@@ -2,8 +2,8 @@
 
 # LeetCode solutions
 
-<img src="https://img.shields.io/badge/solved-16-185FA5?style=flat-square" alt="solved">
-<img src="https://img.shields.io/badge/Python3-15-3B6D11?style=flat-square" alt="Python3">
+<img src="https://img.shields.io/badge/solved-17-185FA5?style=flat-square" alt="solved">
+<img src="https://img.shields.io/badge/Python3-16-3B6D11?style=flat-square" alt="Python3">
 <img src="https://img.shields.io/badge/TypeScript-3-3B6D11?style=flat-square" alt="TypeScript">
 
 </div>
@@ -11,7 +11,7 @@
 ## Progress
 
 <p align="center">
-<img src="https://img.shields.io/badge/Easy-8-3B6D11?style=for-the-badge" alt="Easy">
+<img src="https://img.shields.io/badge/Easy-9-3B6D11?style=for-the-badge" alt="Easy">
 <img src="https://img.shields.io/badge/Medium-7-BA7517?style=for-the-badge" alt="Medium">
 <img src="https://img.shields.io/badge/Hard-1-A32D2D?style=for-the-badge" alt="Hard">
 </p>
@@ -19,11 +19,12 @@
 ## Problems by difficulty
 
 <details>
-<summary><b>Easy</b> (8)</summary>
+<summary><b>Easy</b> (9)</summary>
 
 | # | Problem | Solution |
 | --- | --- | --- |
 | 0001 | [Two Sum](https://leetcode.com/problems/two-sum) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0001-two-sum/) |
+| 0027 | [Remove Element](https://leetcode.com/problems/remove-element) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0027-remove-element/) |
 | 0058 | [Length of Last Word](https://leetcode.com/problems/length-of-last-word/?envType=study-plan-v2&envId=top-interview-150) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0058-length-of-last-word/) |
 | 0088 | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array) | [TypeScript](https://github.com/w4ter-fox/LeetCode/tree/main/TypeScript/Easy/0088-merge-sorted-array/) |
 | 0101 | [Symmetric Tree](https://leetcode.com/problems/symmetric-tree) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0101-symmetric-tree/) |
