@@ -175,6 +175,14 @@ _No problems yet._
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/3947-maximum-number-of-items-from-sale-ii/) | Medium |
+## Union-Find
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2076-process-restricted-friend-requests](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/2076-process-restricted-friend-requests/) | Hard |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2076-process-restricted-friend-requests](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/2076-process-restricted-friend-requests/) | Hard |
 <!---LeetCode Topics End-->
 
 </details>
