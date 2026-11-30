@@ -4,7 +4,7 @@
 
 <img src="https://img.shields.io/badge/solved-18-185FA5?style=flat-square" alt="solved">
 <img src="https://img.shields.io/badge/Python3-17-3B6D11?style=flat-square" alt="Python3">
-<img src="https://img.shields.io/badge/TypeScript-5-3B6D11?style=flat-square" alt="TypeScript">
+<img src="https://img.shields.io/badge/TypeScript-6-3B6D11?style=flat-square" alt="TypeScript">
 
 </div>
 
@@ -41,7 +41,7 @@
 | # | Problem | Solution |
 | --- | --- | --- |
 | 0098 | [Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0098-validate-binary-search-tree/) |
-| 0102 | [Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0102-binary-tree-level-order-traversal/) |
+| 0102 | [Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0102-binary-tree-level-order-traversal/) · [TypeScript](https://github.com/w4ter-fox/LeetCode/tree/main/TypeScript/Medium/0102-binary-tree-level-order-traversal/) |
 | 0114 | [Flatten Binary Tree to Linked List](https://leetcode.com/problems/flatten-binary-tree-to-linked-list) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0114-flatten-binary-tree-to-linked-list/) |
 | 0199 | [Binary Tree Right Side View](https://leetcode.com/problems/binary-tree-right-side-view/) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0199-binary-tree-right-side-view/) |
 | 0236 | [Lowest Common Ancestor of a Binary Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0236-lowest-common-ancestor-of-a-binary-tree/) · [TypeScript](https://github.com/w4ter-fox/LeetCode/tree/main/TypeScript/Medium/0236-lowest-common-ancestor-of-a-binary-tree/) |
