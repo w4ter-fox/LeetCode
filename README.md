@@ -72,12 +72,14 @@
 | [0001-two-sum](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0001-two-sum/) | Easy |
 | [0027-remove-element](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0027-remove-element/) | Easy |
 | [0088-merge-sorted-array](https://github.com/w4ter-fox/LeetCode/tree/main/TypeScript/Easy/0088-merge-sorted-array/) | Easy |
+| [1357-apply-discount-every-n-orders](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/1357-apply-discount-every-n-orders/) | Medium |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/3946-maximum-number-of-items-from-sale-i/) | Medium |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/3947-maximum-number-of-items-from-sale-ii/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0001-two-sum/) | Easy |
+| [1357-apply-discount-every-n-orders](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/1357-apply-discount-every-n-orders/) | Medium |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -188,6 +190,10 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2076-process-restricted-friend-requests](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/2076-process-restricted-friend-requests/) | Hard |
+## Design
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1357-apply-discount-every-n-orders](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/1357-apply-discount-every-n-orders/) | Medium |
 <!---LeetCode Topics End-->
 
 </details>
