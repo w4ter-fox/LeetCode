@@ -89,6 +89,7 @@
 | ------- | ------- |
 | [0058-length-of-last-word](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0058-length-of-last-word/) | Easy |
 | [0205-isomorphic-strings](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0205-isomorphic-strings/) | Easy |
+| [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/1111-maximum-nesting-depth-of-two-valid-parentheses-strings/) | Medium |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -97,6 +98,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0114-flatten-binary-tree-to-linked-list/) | Medium |
+| [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/1111-maximum-nesting-depth-of-two-valid-parentheses-strings/) | Medium |
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -225,6 +227,10 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1201-ugly-number-iii](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/1201-ugly-number-iii/) | Medium |
+## Bracket Sequences
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/1111-maximum-nesting-depth-of-two-valid-parentheses-strings/) | Medium |
 <!---LeetCode Topics End-->
 
 </details>
