@@ -1,0 +1,9 @@
+class Solution:
+    def minimumTotal(self, triangle: list[list[int]]) -> int:
+        dp = triangle[-1][:]
+
+        for k in range(len(triangle) - 2, -1, -1):
+            for i in range(len(triangle[k])):
+                dp[i] = triangle[k][i] + min(dp[i], dp[i + 1])
+
+        return dp[0]
