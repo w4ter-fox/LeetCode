@@ -2,8 +2,8 @@
 
 # LeetCode solutions
 
-<img src="https://img.shields.io/badge/solved-21-185FA5?style=flat-square" alt="solved">
-<img src="https://img.shields.io/badge/Python3-20-3B6D11?style=flat-square" alt="Python3">
+<img src="https://img.shields.io/badge/solved-22-185FA5?style=flat-square" alt="solved">
+<img src="https://img.shields.io/badge/Python3-21-3B6D11?style=flat-square" alt="Python3">
 <img src="https://img.shields.io/badge/TypeScript-7-3B6D11?style=flat-square" alt="TypeScript">
 
 </div>
@@ -12,7 +12,7 @@
 
 <p align="center">
 <img src="https://img.shields.io/badge/Easy-10-3B6D11?style=for-the-badge" alt="Easy">
-<img src="https://img.shields.io/badge/Medium-10-BA7517?style=for-the-badge" alt="Medium">
+<img src="https://img.shields.io/badge/Medium-11-BA7517?style=for-the-badge" alt="Medium">
 <img src="https://img.shields.io/badge/Hard-1-A32D2D?style=for-the-badge" alt="Hard">
 </p>
 
@@ -37,10 +37,11 @@
 </details>
 
 <details>
-<summary><b>Medium</b> (10)</summary>
+<summary><b>Medium</b> (11)</summary>
 
 | # | Problem | Solution |
 | --- | --- | --- |
+| 0006 | [Zigzag Conversion](https://leetcode.com/problems/zigzag-conversion) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0006-zigzag-conversion/) |
 | 0098 | [Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0098-validate-binary-search-tree/) |
 | 0102 | [Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0102-binary-tree-level-order-traversal/) · [TypeScript](https://github.com/w4ter-fox/LeetCode/tree/main/TypeScript/Medium/0102-binary-tree-level-order-traversal/) |
 | 0114 | [Flatten Binary Tree to Linked List](https://leetcode.com/problems/flatten-binary-tree-to-linked-list) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0114-flatten-binary-tree-to-linked-list/) |
