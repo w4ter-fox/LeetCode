@@ -80,6 +80,7 @@
 | [0120-triangle](https://github.com/w4ter-fox/LeetCode/tree/main/0120-triangle/) | Medium |
 | [0139-word-break](https://github.com/w4ter-fox/LeetCode/tree/main/0139-word-break/) | Medium |
 | [0322-coin-change](https://github.com/w4ter-fox/LeetCode/tree/main/0322-coin-change/) | Medium |
+| [0380-insert-delete-getrandom-o1](https://github.com/w4ter-fox/LeetCode/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/1357-apply-discount-every-n-orders/) | Medium |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/3946-maximum-number-of-items-from-sale-i/) | Medium |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/3947-maximum-number-of-items-from-sale-ii/) | Medium |
@@ -89,6 +90,7 @@
 | [0001-two-sum](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0001-two-sum/) | Easy |
 | [0139-word-break](https://github.com/w4ter-fox/LeetCode/tree/main/0139-word-break/) | Medium |
 | [0205-isomorphic-strings](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0205-isomorphic-strings/) | Easy |
+| [0380-insert-delete-getrandom-o1](https://github.com/w4ter-fox/LeetCode/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/1357-apply-discount-every-n-orders/) | Medium |
 ## String
 | Problem Name | Difficulty |
@@ -155,6 +157,7 @@
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0380-insert-delete-getrandom-o1](https://github.com/w4ter-fox/LeetCode/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 | [1201-ugly-number-iii](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/1201-ugly-number-iii/) | Medium |
 | [3360-stone-removal-game](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/3360-stone-removal-game/) | Easy |
 ## Simulation
@@ -217,6 +220,7 @@
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0380-insert-delete-getrandom-o1](https://github.com/w4ter-fox/LeetCode/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/1357-apply-discount-every-n-orders/) | Medium |
 ## Combinatorics
 | Problem Name | Difficulty |
@@ -270,6 +274,10 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0322-coin-change](https://github.com/w4ter-fox/LeetCode/tree/main/0322-coin-change/) | Medium |
+## Randomized
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0380-insert-delete-getrandom-o1](https://github.com/w4ter-fox/LeetCode/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 <!---LeetCode Topics End-->
 
 </details>
