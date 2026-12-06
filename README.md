@@ -83,6 +83,7 @@
 | [0064-minimum-path-sum](https://github.com/w4ter-fox/LeetCode/tree/main/0064-minimum-path-sum/) | Medium |
 | [0088-merge-sorted-array](https://github.com/w4ter-fox/LeetCode/tree/main/TypeScript/Easy/0088-merge-sorted-array/) | Easy |
 | [0120-triangle](https://github.com/w4ter-fox/LeetCode/tree/main/0120-triangle/) | Medium |
+| [0135-candy](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/0135-candy/) | Hard |
 | [0139-word-break](https://github.com/w4ter-fox/LeetCode/tree/main/0139-word-break/) | Medium |
 | [0322-coin-change](https://github.com/w4ter-fox/LeetCode/tree/main/0322-coin-change/) | Medium |
 | [0380-insert-delete-getrandom-o1](https://github.com/w4ter-fox/LeetCode/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
@@ -196,6 +197,7 @@
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0135-candy](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/0135-candy/) | Hard |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/3946-maximum-number-of-items-from-sale-i/) | Medium |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/3947-maximum-number-of-items-from-sale-ii/) | Medium |
 ## DP on Trees
