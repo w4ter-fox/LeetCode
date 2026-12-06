@@ -2,8 +2,8 @@
 
 # LeetCode solutions
 
-<img src="https://img.shields.io/badge/solved-24-185FA5?style=flat-square" alt="solved">
-<img src="https://img.shields.io/badge/Python3-23-3B6D11?style=flat-square" alt="Python3">
+<img src="https://img.shields.io/badge/solved-25-185FA5?style=flat-square" alt="solved">
+<img src="https://img.shields.io/badge/Python3-24-3B6D11?style=flat-square" alt="Python3">
 <img src="https://img.shields.io/badge/TypeScript-8-3B6D11?style=flat-square" alt="TypeScript">
 
 </div>
@@ -12,7 +12,7 @@
 
 <p align="center">
 <img src="https://img.shields.io/badge/Easy-10-3B6D11?style=for-the-badge" alt="Easy">
-<img src="https://img.shields.io/badge/Medium-12-BA7517?style=for-the-badge" alt="Medium">
+<img src="https://img.shields.io/badge/Medium-13-BA7517?style=for-the-badge" alt="Medium">
 <img src="https://img.shields.io/badge/Hard-2-A32D2D?style=for-the-badge" alt="Hard">
 </p>
 
@@ -37,7 +37,7 @@
 </details>
 
 <details>
-<summary><b>Medium</b> (12)</summary>
+<summary><b>Medium</b> (13)</summary>
 
 | # | Problem | Solution |
 | --- | --- | --- |
@@ -45,6 +45,7 @@
 | 0098 | [Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0098-validate-binary-search-tree/) |
 | 0102 | [Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0102-binary-tree-level-order-traversal/) · [TypeScript](https://github.com/w4ter-fox/LeetCode/tree/main/TypeScript/Medium/0102-binary-tree-level-order-traversal/) |
 | 0114 | [Flatten Binary Tree to Linked List](https://leetcode.com/problems/flatten-binary-tree-to-linked-list) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0114-flatten-binary-tree-to-linked-list/) |
+| 0129 | [Sum Root to Leaf Numbers](https://leetcode.com/problems/sum-root-to-leaf-numbers) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0129-sum-root-to-leaf-numbers/) |
 | 0199 | [Binary Tree Right Side View](https://leetcode.com/problems/binary-tree-right-side-view/) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0199-binary-tree-right-side-view/) |
 | 0236 | [Lowest Common Ancestor of a Binary Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0236-lowest-common-ancestor-of-a-binary-tree/) · [TypeScript](https://github.com/w4ter-fox/LeetCode/tree/main/TypeScript/Medium/0236-lowest-common-ancestor-of-a-binary-tree/) |
 | 0453 | [Minimum Moves to Equal Array Elements](https://leetcode.com/problems/minimum-moves-to-equal-array-elements) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0453-minimum-moves-to-equal-array-elements/) |
