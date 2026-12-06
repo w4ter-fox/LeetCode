@@ -126,6 +126,7 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0112-path-sum](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0112-path-sum/) | Easy |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0114-flatten-binary-tree-to-linked-list/) | Medium |
+| [0124-binary-tree-maximum-path-sum](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0129-sum-root-to-leaf-numbers](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0129-sum-root-to-leaf-numbers/) | Medium |
 | [0199-binary-tree-right-side-view](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0199-binary-tree-right-side-view/) | Medium |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/w4ter-fox/LeetCode/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
@@ -139,6 +140,7 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0112-path-sum](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0112-path-sum/) | Easy |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0114-flatten-binary-tree-to-linked-list/) | Medium |
+| [0124-binary-tree-maximum-path-sum](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0129-sum-root-to-leaf-numbers](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0129-sum-root-to-leaf-numbers/) | Medium |
 | [0199-binary-tree-right-side-view](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0199-binary-tree-right-side-view/) | Medium |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/w4ter-fox/LeetCode/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
@@ -154,6 +156,7 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0112-path-sum](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0112-path-sum/) | Easy |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0114-flatten-binary-tree-to-linked-list/) | Medium |
+| [0124-binary-tree-maximum-path-sum](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0129-sum-root-to-leaf-numbers](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0129-sum-root-to-leaf-numbers/) | Medium |
 | [0199-binary-tree-right-side-view](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0199-binary-tree-right-side-view/) | Medium |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/w4ter-fox/LeetCode/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
@@ -185,6 +188,7 @@
 | ------- | ------- |
 | [0064-minimum-path-sum](https://github.com/w4ter-fox/LeetCode/tree/main/0064-minimum-path-sum/) | Medium |
 | [0120-triangle](https://github.com/w4ter-fox/LeetCode/tree/main/0120-triangle/) | Medium |
+| [0124-binary-tree-maximum-path-sum](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0139-word-break](https://github.com/w4ter-fox/LeetCode/tree/main/0139-word-break/) | Medium |
 | [0322-coin-change](https://github.com/w4ter-fox/LeetCode/tree/main/0322-coin-change/) | Medium |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/3946-maximum-number-of-items-from-sale-i/) | Medium |
@@ -196,6 +200,7 @@
 ## DP on Trees
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0124-binary-tree-maximum-path-sum](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0543-diameter-of-binary-tree](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0543-diameter-of-binary-tree/) | Easy |
 ## Binary Search Tree
 | Problem Name | Difficulty |
