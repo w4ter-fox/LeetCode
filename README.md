@@ -2,8 +2,8 @@
 
 # LeetCode solutions
 
-<img src="https://img.shields.io/badge/solved-23-185FA5?style=flat-square" alt="solved">
-<img src="https://img.shields.io/badge/Python3-22-3B6D11?style=flat-square" alt="Python3">
+<img src="https://img.shields.io/badge/solved-24-185FA5?style=flat-square" alt="solved">
+<img src="https://img.shields.io/badge/Python3-23-3B6D11?style=flat-square" alt="Python3">
 <img src="https://img.shields.io/badge/TypeScript-8-3B6D11?style=flat-square" alt="TypeScript">
 
 </div>
@@ -13,7 +13,7 @@
 <p align="center">
 <img src="https://img.shields.io/badge/Easy-10-3B6D11?style=for-the-badge" alt="Easy">
 <img src="https://img.shields.io/badge/Medium-12-BA7517?style=for-the-badge" alt="Medium">
-<img src="https://img.shields.io/badge/Hard-1-A32D2D?style=for-the-badge" alt="Hard">
+<img src="https://img.shields.io/badge/Hard-2-A32D2D?style=for-the-badge" alt="Hard">
 </p>
 
 ## Problems by difficulty
@@ -57,11 +57,12 @@
 </details>
 
 <details>
-<summary><b>Hard</b> (1)</summary>
+<summary><b>Hard</b> (2)</summary>
 
 | # | Problem | Solution |
 | --- | --- | --- |
 | 2076 | [Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/2076-process-restricted-friend-requests/) |
+| 2097 | [Valid Arrangement of Pairs](https://leetcode.com/problems/valid-arrangement-of-pairs) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/2097-valid-arrangement-of-pairs/) |
 
 </details>
 
