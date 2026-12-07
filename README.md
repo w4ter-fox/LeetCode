@@ -2,8 +2,8 @@
 
 # LeetCode solutions
 
-<img src="https://img.shields.io/badge/solved-28-185FA5?style=flat-square" alt="solved">
-<img src="https://img.shields.io/badge/Python3-27-3B6D11?style=flat-square" alt="Python3">
+<img src="https://img.shields.io/badge/solved-29-185FA5?style=flat-square" alt="solved">
+<img src="https://img.shields.io/badge/Python3-28-3B6D11?style=flat-square" alt="Python3">
 <img src="https://img.shields.io/badge/TypeScript-8-3B6D11?style=flat-square" alt="TypeScript">
 
 </div>
@@ -12,7 +12,7 @@
 
 <p align="center">
 <img src="https://img.shields.io/badge/Easy-10-3B6D11?style=for-the-badge" alt="Easy">
-<img src="https://img.shields.io/badge/Medium-14-BA7517?style=for-the-badge" alt="Medium">
+<img src="https://img.shields.io/badge/Medium-15-BA7517?style=for-the-badge" alt="Medium">
 <img src="https://img.shields.io/badge/Hard-4-A32D2D?style=for-the-badge" alt="Hard">
 </p>
 
@@ -37,7 +37,7 @@
 </details>
 
 <details>
-<summary><b>Medium</b> (14)</summary>
+<summary><b>Medium</b> (15)</summary>
 
 | # | Problem | Solution |
 | --- | --- | --- |
@@ -53,6 +53,7 @@
 | 1111 | [Maximum Nesting Depth of Two Valid Parentheses Strings](https://leetcode.com/problems/maximum-nesting-depth-of-two-valid-parentheses-strings) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/1111-maximum-nesting-depth-of-two-valid-parentheses-strings/) · [TypeScript](https://github.com/w4ter-fox/LeetCode/tree/main/TypeScript/Medium/1111-maximum-nesting-depth-of-two-valid-parentheses-strings/) |
 | 1201 | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/1201-ugly-number-iii/) |
 | 1357 | [Apply Discount Every n Orders](https://leetcode.com/problems/apply-discount-every-n-orders) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/1357-apply-discount-every-n-orders/) · [TypeScript](https://github.com/w4ter-fox/LeetCode/tree/main/TypeScript/Medium/1357-apply-discount-every-n-orders/) |
+| 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) |
 | 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/3946-maximum-number-of-items-from-sale-i/) |
 | 3947 | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/3947-maximum-number-of-items-from-sale-ii/) · [TypeScript](https://github.com/w4ter-fox/LeetCode/tree/main/TypeScript/Medium/3947-maximum-number-of-items-from-sale-ii/) |
 
