@@ -137,6 +137,7 @@
 | [0129-sum-root-to-leaf-numbers](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0129-sum-root-to-leaf-numbers/) | Medium |
 | [0173-binary-search-tree-iterator](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0173-binary-search-tree-iterator/) | Medium |
 | [0199-binary-tree-right-side-view](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0199-binary-tree-right-side-view/) | Medium |
+| [0222-count-complete-tree-nodes](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0222-count-complete-tree-nodes/) | Medium |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/w4ter-fox/LeetCode/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0543-diameter-of-binary-tree/) | Easy |
@@ -168,6 +169,7 @@
 | [0129-sum-root-to-leaf-numbers](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0129-sum-root-to-leaf-numbers/) | Medium |
 | [0173-binary-search-tree-iterator](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0173-binary-search-tree-iterator/) | Medium |
 | [0199-binary-tree-right-side-view](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0199-binary-tree-right-side-view/) | Medium |
+| [0222-count-complete-tree-nodes](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0222-count-complete-tree-nodes/) | Medium |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/w4ter-fox/LeetCode/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0543-diameter-of-binary-tree/) | Easy |
@@ -219,6 +221,7 @@
 | ------- | ------- |
 | [0098-validate-binary-search-tree](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0098-validate-binary-search-tree/) | Medium |
 | [0173-binary-search-tree-iterator](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0173-binary-search-tree-iterator/) | Medium |
+| [0222-count-complete-tree-nodes](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0222-count-complete-tree-nodes/) | Medium |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/w4ter-fox/LeetCode/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 | [1201-ugly-number-iii](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/1201-ugly-number-iii/) | Medium |
 ## Binary Lifting
@@ -330,6 +333,10 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0173-binary-search-tree-iterator](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0173-binary-search-tree-iterator/) | Medium |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0222-count-complete-tree-nodes](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0222-count-complete-tree-nodes/) | Medium |
 <!---LeetCode Topics End-->
 
 </details>
