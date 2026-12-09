@@ -85,6 +85,7 @@
 | ------- | ------- |
 | [0001-two-sum](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0001-two-sum/) | Easy |
 | [0027-remove-element](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0027-remove-element/) | Easy |
+| [0036-valid-sudoku](https://github.com/w4ter-fox/LeetCode/tree/main/0036-valid-sudoku/) | Medium |
 | [0064-minimum-path-sum](https://github.com/w4ter-fox/LeetCode/tree/main/0064-minimum-path-sum/) | Medium |
 | [0088-merge-sorted-array](https://github.com/w4ter-fox/LeetCode/tree/main/TypeScript/Easy/0088-merge-sorted-array/) | Easy |
 | [0120-triangle](https://github.com/w4ter-fox/LeetCode/tree/main/0120-triangle/) | Medium |
@@ -102,6 +103,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0001-two-sum/) | Easy |
+| [0036-valid-sudoku](https://github.com/w4ter-fox/LeetCode/tree/main/0036-valid-sudoku/) | Medium |
 | [0139-word-break](https://github.com/w4ter-fox/LeetCode/tree/main/0139-word-break/) | Medium |
 | [0205-isomorphic-strings](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0205-isomorphic-strings/) | Easy |
 | [0380-insert-delete-getrandom-o1](https://github.com/w4ter-fox/LeetCode/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
@@ -297,6 +299,7 @@
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0036-valid-sudoku](https://github.com/w4ter-fox/LeetCode/tree/main/0036-valid-sudoku/) | Medium |
 | [0064-minimum-path-sum](https://github.com/w4ter-fox/LeetCode/tree/main/0064-minimum-path-sum/) | Medium |
 ## Trie
 | Problem Name | Difficulty |
