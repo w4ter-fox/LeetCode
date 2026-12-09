@@ -100,6 +100,7 @@
 | [0380-insert-delete-getrandom-o1](https://github.com/w4ter-fox/LeetCode/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/1357-apply-discount-every-n-orders/) | Medium |
+| [1431-kids-with-the-greatest-number-of-candies](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/1431-kids-with-the-greatest-number-of-candies/) | Easy |
 | [2097-valid-arrangement-of-pairs](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/2097-valid-arrangement-of-pairs/) | Hard |
 | [2256-minimum-average-difference](https://github.com/w4ter-fox/LeetCode/tree/main/2256-minimum-average-difference/) | Medium |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/3946-maximum-number-of-items-from-sale-i/) | Medium |
