@@ -1,16 +1,10 @@
 class Solution:
     def isValidSudoku(self, board: list[list[str]]) -> bool:
-        rows = [[False] * 9 for _ in range(9)]
-        cols = [[False] * 9 for _ in range(9)]
-        boxes = [[False] * 9 for _ in range(9)]
-
+        res = []
         for i in range(9):
             for j in range(9):
-                if board[i][j] != ".":
-                    num = ord(board[i][j]) - ord("1")
-                    boxIndex = (i // 3) * 3 + (j // 3)
-                    if rows[i][num] or cols[j][num] or boxes[boxIndex][num]:
-                        return False
-                    rows[i][num] = cols[j][num] = boxes[boxIndex][num] = True
+                element = board[i][j]
+                if element != ".":
+                    res += [(i, element), (element, j), (i // 3, j // 3, element)]
 
-        return True
+        return len(res) == len(set(res))
