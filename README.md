@@ -2,8 +2,8 @@
 
 # LeetCode solutions
 
-<img src="https://img.shields.io/badge/solved-38-185FA5?style=flat-square" alt="solved">
-<img src="https://img.shields.io/badge/Python3-37-3B6D11?style=flat-square" alt="Python3">
+<img src="https://img.shields.io/badge/solved-39-185FA5?style=flat-square" alt="solved">
+<img src="https://img.shields.io/badge/Python3-38-3B6D11?style=flat-square" alt="Python3">
 <img src="https://img.shields.io/badge/TypeScript-9-3B6D11?style=flat-square" alt="TypeScript">
 
 </div>
@@ -11,7 +11,7 @@
 ## Progress
 
 <p align="center">
-<img src="https://img.shields.io/badge/Easy-16-3B6D11?style=for-the-badge" alt="Easy">
+<img src="https://img.shields.io/badge/Easy-17-3B6D11?style=for-the-badge" alt="Easy">
 <img src="https://img.shields.io/badge/Medium-18-BA7517?style=for-the-badge" alt="Medium">
 <img src="https://img.shields.io/badge/Hard-4-A32D2D?style=for-the-badge" alt="Hard">
 </p>
@@ -19,7 +19,7 @@
 ## Problems by difficulty
 
 <details>
-<summary><b>Easy</b> (16)</summary>
+<summary><b>Easy</b> (17)</summary>
 
 | # | Problem | Solution |
 | --- | --- | --- |
@@ -31,6 +31,7 @@
 | 0104 | [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0104-maximum-depth-of-binary-tree/) |
 | 0108 | [Convert Sorted Array to Binary Search Tree](https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0108-convert-sorted-array-to-binary-search-tree/) |
 | 0112 | [Path Sum](https://leetcode.com/problems/path-sum) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0112-path-sum/) |
+| 0190 | [Reverse Bits](https://leetcode.com/problems/reverse-bits) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0190-reverse-bits/) |
 | 0205 | [Isomorphic Strings](https://leetcode.com/problems/isomorphic-strings) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0205-isomorphic-strings/) |
 | 0543 | [Diameter of Binary Tree](https://leetcode.com/problems/diameter-of-binary-tree/) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0543-diameter-of-binary-tree/) |
 | 0637 | [Average of Levels in Binary Tree](https://leetcode.com/problems/average-of-levels-in-binary-tree) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0637-average-of-levels-in-binary-tree/) |
