@@ -2,8 +2,8 @@
 
 # LeetCode solutions
 
-<img src="https://img.shields.io/badge/solved-37-185FA5?style=flat-square" alt="solved">
-<img src="https://img.shields.io/badge/Python3-36-3B6D11?style=flat-square" alt="Python3">
+<img src="https://img.shields.io/badge/solved-38-185FA5?style=flat-square" alt="solved">
+<img src="https://img.shields.io/badge/Python3-37-3B6D11?style=flat-square" alt="Python3">
 <img src="https://img.shields.io/badge/TypeScript-9-3B6D11?style=flat-square" alt="TypeScript">
 
 </div>
@@ -12,7 +12,7 @@
 
 <p align="center">
 <img src="https://img.shields.io/badge/Easy-16-3B6D11?style=for-the-badge" alt="Easy">
-<img src="https://img.shields.io/badge/Medium-17-BA7517?style=for-the-badge" alt="Medium">
+<img src="https://img.shields.io/badge/Medium-18-BA7517?style=for-the-badge" alt="Medium">
 <img src="https://img.shields.io/badge/Hard-4-A32D2D?style=for-the-badge" alt="Hard">
 </p>
 
@@ -43,7 +43,7 @@
 </details>
 
 <details>
-<summary><b>Medium</b> (17)</summary>
+<summary><b>Medium</b> (18)</summary>
 
 | # | Problem | Solution |
 | --- | --- | --- |
@@ -52,6 +52,7 @@
 | 0102 | [Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0102-binary-tree-level-order-traversal/) · [TypeScript](https://github.com/w4ter-fox/LeetCode/tree/main/TypeScript/Medium/0102-binary-tree-level-order-traversal/) |
 | 0114 | [Flatten Binary Tree to Linked List](https://leetcode.com/problems/flatten-binary-tree-to-linked-list) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0114-flatten-binary-tree-to-linked-list/) |
 | 0129 | [Sum Root to Leaf Numbers](https://leetcode.com/problems/sum-root-to-leaf-numbers) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0129-sum-root-to-leaf-numbers/) |
+| 0133 | [Clone Graph](https://leetcode.com/problems/clone-graph) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0133-clone-graph/) |
 | 0173 | [Binary Search Tree Iterator](https://leetcode.com/problems/binary-search-tree-iterator) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0173-binary-search-tree-iterator/) |
 | 0199 | [Binary Tree Right Side View](https://leetcode.com/problems/binary-tree-right-side-view/) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0199-binary-tree-right-side-view/) |
 | 0222 | [Count Complete Tree Nodes](https://leetcode.com/problems/count-complete-tree-nodes) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0222-count-complete-tree-nodes/) |
