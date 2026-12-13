@@ -4,7 +4,7 @@
 
 <img src="https://img.shields.io/badge/solved-44-185FA5?style=flat-square" alt="solved">
 <img src="https://img.shields.io/badge/Python3-43-3B6D11?style=flat-square" alt="Python3">
-<img src="https://img.shields.io/badge/TypeScript-10-3B6D11?style=flat-square" alt="TypeScript">
+<img src="https://img.shields.io/badge/TypeScript-11-3B6D11?style=flat-square" alt="TypeScript">
 
 </div>
 
@@ -25,7 +25,7 @@
 | --- | --- | --- |
 | 0001 | [Two Sum](https://leetcode.com/problems/two-sum) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0001-two-sum/) |
 | 0027 | [Remove Element](https://leetcode.com/problems/remove-element) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0027-remove-element/) · [TypeScript](https://github.com/w4ter-fox/LeetCode/tree/main/TypeScript/Easy/0027-remove-element/) |
-| 0035 | [Search Insert Position](https://leetcode.com/problems/search-insert-position) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0035-search-insert-position/) |
+| 0035 | [Search Insert Position](https://leetcode.com/problems/search-insert-position) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0035-search-insert-position/) · [TypeScript](https://github.com/w4ter-fox/LeetCode/tree/main/TypeScript/Easy/0035-search-insert-position/) |
 | 0058 | [Length of Last Word](https://leetcode.com/problems/length-of-last-word/?envType=study-plan-v2&envId=top-interview-150) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0058-length-of-last-word/) |
 | 0088 | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array) | [TypeScript](https://github.com/w4ter-fox/LeetCode/tree/main/TypeScript/Easy/0088-merge-sorted-array/) |
 | 0101 | [Symmetric Tree](https://leetcode.com/problems/symmetric-tree) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0101-symmetric-tree/) |
