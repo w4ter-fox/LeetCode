@@ -177,6 +177,7 @@
 | [0129-sum-root-to-leaf-numbers](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0129-sum-root-to-leaf-numbers/) | Medium |
 | [0133-clone-graph](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0133-clone-graph/) | Medium |
 | [0199-binary-tree-right-side-view](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0199-binary-tree-right-side-view/) | Medium |
+| [0207-course-schedule](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0207-course-schedule/) | Medium |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/w4ter-fox/LeetCode/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0399-evaluate-division](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0399-evaluate-division/) | Medium |
@@ -213,6 +214,7 @@
 | [0112-path-sum](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0112-path-sum/) | Easy |
 | [0133-clone-graph](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0133-clone-graph/) | Medium |
 | [0199-binary-tree-right-side-view](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0199-binary-tree-right-side-view/) | Medium |
+| [0207-course-schedule](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0207-course-schedule/) | Medium |
 | [0322-coin-change](https://github.com/w4ter-fox/LeetCode/tree/main/0322-coin-change/) | Medium |
 | [0399-evaluate-division](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0399-evaluate-division/) | Medium |
 | [0637-average-of-levels-in-binary-tree](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0637-average-of-levels-in-binary-tree/) | Easy |
@@ -294,6 +296,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0133-clone-graph](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0133-clone-graph/) | Medium |
+| [0207-course-schedule](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0207-course-schedule/) | Medium |
 | [0399-evaluate-division](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0399-evaluate-division/) | Medium |
 | [2076-process-restricted-friend-requests](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/2076-process-restricted-friend-requests/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/2097-valid-arrangement-of-pairs/) | Hard |
@@ -404,6 +407,14 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0399-evaluate-division](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0399-evaluate-division/) | Medium |
+## Topological Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0207-course-schedule](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0207-course-schedule/) | Medium |
+## Directed Acyclic Graph
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0207-course-schedule](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0207-course-schedule/) | Medium |
 <!---LeetCode Topics End-->
 
 </details>
