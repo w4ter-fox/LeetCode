@@ -2,8 +2,8 @@
 
 # LeetCode solutions
 
-<img src="https://img.shields.io/badge/solved-44-185FA5?style=flat-square" alt="solved">
-<img src="https://img.shields.io/badge/Python3-43-3B6D11?style=flat-square" alt="Python3">
+<img src="https://img.shields.io/badge/solved-45-185FA5?style=flat-square" alt="solved">
+<img src="https://img.shields.io/badge/Python3-44-3B6D11?style=flat-square" alt="Python3">
 <img src="https://img.shields.io/badge/TypeScript-11-3B6D11?style=flat-square" alt="TypeScript">
 
 </div>
@@ -12,7 +12,7 @@
 
 <p align="center">
 <img src="https://img.shields.io/badge/Easy-19-3B6D11?style=for-the-badge" alt="Easy">
-<img src="https://img.shields.io/badge/Medium-21-BA7517?style=for-the-badge" alt="Medium">
+<img src="https://img.shields.io/badge/Medium-22-BA7517?style=for-the-badge" alt="Medium">
 <img src="https://img.shields.io/badge/Hard-4-A32D2D?style=for-the-badge" alt="Hard">
 </p>
 
@@ -46,11 +46,12 @@
 </details>
 
 <details>
-<summary><b>Medium</b> (21)</summary>
+<summary><b>Medium</b> (22)</summary>
 
 | # | Problem | Solution |
 | --- | --- | --- |
 | 0006 | [Zigzag Conversion](https://leetcode.com/problems/zigzag-conversion) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0006-zigzag-conversion/) · [TypeScript](https://github.com/w4ter-fox/LeetCode/tree/main/TypeScript/Medium/0006-zigzag-conversion/) |
+| 0074 | [Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0074-search-a-2d-matrix/) |
 | 0098 | [Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0098-validate-binary-search-tree/) |
 | 0102 | [Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0102-binary-tree-level-order-traversal/) · [TypeScript](https://github.com/w4ter-fox/LeetCode/tree/main/TypeScript/Medium/0102-binary-tree-level-order-traversal/) |
 | 0114 | [Flatten Binary Tree to Linked List](https://leetcode.com/problems/flatten-binary-tree-to-linked-list) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0114-flatten-binary-tree-to-linked-list/) |
