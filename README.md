@@ -102,6 +102,7 @@
 | [0139-word-break](https://github.com/w4ter-fox/LeetCode/tree/main/0139-word-break/) | Medium |
 | [0322-coin-change](https://github.com/w4ter-fox/LeetCode/tree/main/0322-coin-change/) | Medium |
 | [0380-insert-delete-getrandom-o1](https://github.com/w4ter-fox/LeetCode/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
+| [0399-evaluate-division](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0399-evaluate-division/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/1357-apply-discount-every-n-orders/) | Medium |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/1431-kids-with-the-greatest-number-of-candies/) | Easy |
@@ -126,6 +127,7 @@
 | [0058-length-of-last-word](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0058-length-of-last-word/) | Easy |
 | [0139-word-break](https://github.com/w4ter-fox/LeetCode/tree/main/0139-word-break/) | Medium |
 | [0205-isomorphic-strings](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0205-isomorphic-strings/) | Easy |
+| [0399-evaluate-division](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0399-evaluate-division/) | Medium |
 | [1071-greatest-common-divisor-of-strings](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/1071-greatest-common-divisor-of-strings/) | Easy |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/1111-maximum-nesting-depth-of-two-valid-parentheses-strings/) | Medium |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
@@ -176,6 +178,7 @@
 | [0199-binary-tree-right-side-view](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0199-binary-tree-right-side-view/) | Medium |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/w4ter-fox/LeetCode/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
+| [0399-evaluate-division](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0399-evaluate-division/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0543-diameter-of-binary-tree/) | Easy |
 | [0637-average-of-levels-in-binary-tree](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0637-average-of-levels-in-binary-tree/) | Easy |
 | [0872-leaf-similar-trees](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0872-leaf-similar-trees/) | Easy |
@@ -210,6 +213,7 @@
 | [0133-clone-graph](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0133-clone-graph/) | Medium |
 | [0199-binary-tree-right-side-view](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0199-binary-tree-right-side-view/) | Medium |
 | [0322-coin-change](https://github.com/w4ter-fox/LeetCode/tree/main/0322-coin-change/) | Medium |
+| [0399-evaluate-division](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0399-evaluate-division/) | Medium |
 | [0637-average-of-levels-in-binary-tree](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0637-average-of-levels-in-binary-tree/) | Easy |
 ## Math
 | Problem Name | Difficulty |
@@ -283,11 +287,13 @@
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0399-evaluate-division](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0399-evaluate-division/) | Medium |
 | [2076-process-restricted-friend-requests](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/2076-process-restricted-friend-requests/) | Hard |
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0133-clone-graph](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0133-clone-graph/) | Medium |
+| [0399-evaluate-division](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0399-evaluate-division/) | Medium |
 | [2076-process-restricted-friend-requests](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/2076-process-restricted-friend-requests/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/2097-valid-arrangement-of-pairs/) | Hard |
 ## Design
@@ -385,6 +391,18 @@
 | ------- | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0190-reverse-bits](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0190-reverse-bits/) | Easy |
+## Shortest Path
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0399-evaluate-division](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0399-evaluate-division/) | Medium |
+## Bellman–Ford Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0399-evaluate-division](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0399-evaluate-division/) | Medium |
+## Floyd–Warshall Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0399-evaluate-division](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0399-evaluate-division/) | Medium |
 <!---LeetCode Topics End-->
 
 </details>
