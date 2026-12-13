@@ -2,28 +2,29 @@
 
 # LeetCode solutions
 
-<img src="https://img.shields.io/badge/solved-45-185FA5?style=flat-square" alt="solved">
-<img src="https://img.shields.io/badge/Python3-44-3B6D11?style=flat-square" alt="Python3">
-<img src="https://img.shields.io/badge/TypeScript-11-3B6D11?style=flat-square" alt="TypeScript">
+<img src="https://img.shields.io/badge/solved-55-185FA5?style=flat-square" alt="solved">
+<img src="https://img.shields.io/badge/Python3-54-3B6D11?style=flat-square" alt="Python3">
+<img src="https://img.shields.io/badge/TypeScript-12-3B6D11?style=flat-square" alt="TypeScript">
 
 </div>
 
 ## Progress
 
 <p align="center">
-<img src="https://img.shields.io/badge/Easy-19-3B6D11?style=for-the-badge" alt="Easy">
-<img src="https://img.shields.io/badge/Medium-22-BA7517?style=for-the-badge" alt="Medium">
+<img src="https://img.shields.io/badge/Easy-20-3B6D11?style=for-the-badge" alt="Easy">
+<img src="https://img.shields.io/badge/Medium-31-BA7517?style=for-the-badge" alt="Medium">
 <img src="https://img.shields.io/badge/Hard-4-A32D2D?style=for-the-badge" alt="Hard">
 </p>
 
 ## Problems by difficulty
 
 <details>
-<summary><b>Easy</b> (19)</summary>
+<summary><b>Easy</b> (20)</summary>
 
 | # | Problem | Solution |
 | --- | --- | --- |
 | 0001 | [Two Sum](https://leetcode.com/problems/two-sum) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0001-two-sum/) |
+| 0009 | [Palindrome Number](https://leetcode.com/problems/palindrome-number) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0009-palindrome-number/) |
 | 0027 | [Remove Element](https://leetcode.com/problems/remove-element) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0027-remove-element/) · [TypeScript](https://github.com/w4ter-fox/LeetCode/tree/main/TypeScript/Easy/0027-remove-element/) |
 | 0035 | [Search Insert Position](https://leetcode.com/problems/search-insert-position) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0035-search-insert-position/) · [TypeScript](https://github.com/w4ter-fox/LeetCode/tree/main/TypeScript/Easy/0035-search-insert-position/) |
 | 0058 | [Length of Last Word](https://leetcode.com/problems/length-of-last-word/?envType=study-plan-v2&envId=top-interview-150) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0058-length-of-last-word/) |
@@ -46,29 +47,38 @@
 </details>
 
 <details>
-<summary><b>Medium</b> (22)</summary>
+<summary><b>Medium</b> (31)</summary>
 
 | # | Problem | Solution |
 | --- | --- | --- |
 | 0006 | [Zigzag Conversion](https://leetcode.com/problems/zigzag-conversion) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0006-zigzag-conversion/) · [TypeScript](https://github.com/w4ter-fox/LeetCode/tree/main/TypeScript/Medium/0006-zigzag-conversion/) |
+| 0036 | [Valid Sudoku](https://leetcode.com/problems/valid-sudoku) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0036-valid-sudoku/) |
+| 0064 | [Minimum Path Sum](https://leetcode.com/problems/minimum-path-sum) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0064-minimum-path-sum/) · [TypeScript](https://github.com/w4ter-fox/LeetCode/tree/main/TypeScript/Medium/0064-minimum-path-sum/) |
 | 0074 | [Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0074-search-a-2d-matrix/) |
 | 0098 | [Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0098-validate-binary-search-tree/) |
 | 0102 | [Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0102-binary-tree-level-order-traversal/) · [TypeScript](https://github.com/w4ter-fox/LeetCode/tree/main/TypeScript/Medium/0102-binary-tree-level-order-traversal/) |
 | 0114 | [Flatten Binary Tree to Linked List](https://leetcode.com/problems/flatten-binary-tree-to-linked-list) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0114-flatten-binary-tree-to-linked-list/) |
+| 0120 | [Triangle](https://leetcode.com/problems/triangle) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0120-triangle/) |
 | 0129 | [Sum Root to Leaf Numbers](https://leetcode.com/problems/sum-root-to-leaf-numbers) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0129-sum-root-to-leaf-numbers/) |
 | 0133 | [Clone Graph](https://leetcode.com/problems/clone-graph) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0133-clone-graph/) |
+| 0139 | [Word Break](https://leetcode.com/problems/word-break) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0139-word-break/) |
 | 0173 | [Binary Search Tree Iterator](https://leetcode.com/problems/binary-search-tree-iterator) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0173-binary-search-tree-iterator/) |
 | 0199 | [Binary Tree Right Side View](https://leetcode.com/problems/binary-tree-right-side-view/) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0199-binary-tree-right-side-view/) |
 | 0207 | [Course Schedule](https://leetcode.com/problems/course-schedule) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0207-course-schedule/) |
 | 0210 | [Course Schedule II](https://leetcode.com/problems/course-schedule-ii) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0210-course-schedule-ii/) |
 | 0222 | [Count Complete Tree Nodes](https://leetcode.com/problems/count-complete-tree-nodes) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0222-count-complete-tree-nodes/) |
+| 0230 | [Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0230-kth-smallest-element-in-a-bst/) |
 | 0236 | [Lowest Common Ancestor of a Binary Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0236-lowest-common-ancestor-of-a-binary-tree/) · [TypeScript](https://github.com/w4ter-fox/LeetCode/tree/main/TypeScript/Medium/0236-lowest-common-ancestor-of-a-binary-tree/) |
+| 0322 | [Coin Change](https://leetcode.com/problems/coin-change) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0322-coin-change/) |
+| 0380 | [Insert Delete GetRandom O(1)](https://leetcode.com/problems/insert-delete-getrandom-o1) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0380-insert-delete-getrandom-o1/) |
 | 0399 | [Evaluate Division](https://leetcode.com/problems/evaluate-division) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0399-evaluate-division/) |
 | 0453 | [Minimum Moves to Equal Array Elements](https://leetcode.com/problems/minimum-moves-to-equal-array-elements) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0453-minimum-moves-to-equal-array-elements/) |
 | 1111 | [Maximum Nesting Depth of Two Valid Parentheses Strings](https://leetcode.com/problems/maximum-nesting-depth-of-two-valid-parentheses-strings) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/1111-maximum-nesting-depth-of-two-valid-parentheses-strings/) · [TypeScript](https://github.com/w4ter-fox/LeetCode/tree/main/TypeScript/Medium/1111-maximum-nesting-depth-of-two-valid-parentheses-strings/) |
 | 1201 | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/1201-ugly-number-iii/) |
 | 1357 | [Apply Discount Every n Orders](https://leetcode.com/problems/apply-discount-every-n-orders) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/1357-apply-discount-every-n-orders/) · [TypeScript](https://github.com/w4ter-fox/LeetCode/tree/main/TypeScript/Medium/1357-apply-discount-every-n-orders/) |
 | 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) |
+| 2256 | [Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/2256-minimum-average-difference/) |
+| 3561 | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/3561-resulting-string-after-adjacent-removals/) |
 | 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/3946-maximum-number-of-items-from-sale-i/) |
 | 3947 | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/3947-maximum-number-of-items-from-sale-ii/) · [TypeScript](https://github.com/w4ter-fox/LeetCode/tree/main/TypeScript/Medium/3947-maximum-number-of-items-from-sale-ii/) |
 | 3983 | [Subsequence After One Replacement](https://leetcode.com/problems/subsequence-after-one-replacement) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/3983-subsequence-after-one-replacement/) |
