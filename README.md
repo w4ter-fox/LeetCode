@@ -2,8 +2,8 @@
 
 # LeetCode solutions
 
-<img src="https://img.shields.io/badge/solved-56-185FA5?style=flat-square" alt="solved">
-<img src="https://img.shields.io/badge/Python3-55-3B6D11?style=flat-square" alt="Python3">
+<img src="https://img.shields.io/badge/solved-57-185FA5?style=flat-square" alt="solved">
+<img src="https://img.shields.io/badge/Python3-56-3B6D11?style=flat-square" alt="Python3">
 <img src="https://img.shields.io/badge/TypeScript-12-3B6D11?style=flat-square" alt="TypeScript">
 
 </div>
@@ -12,7 +12,7 @@
 
 <p align="center">
 <img src="https://img.shields.io/badge/Easy-20-3B6D11?style=for-the-badge" alt="Easy">
-<img src="https://img.shields.io/badge/Medium-31-BA7517?style=for-the-badge" alt="Medium">
+<img src="https://img.shields.io/badge/Medium-32-BA7517?style=for-the-badge" alt="Medium">
 <img src="https://img.shields.io/badge/Hard-5-A32D2D?style=for-the-badge" alt="Hard">
 </p>
 
@@ -47,7 +47,7 @@
 </details>
 
 <details>
-<summary><b>Medium</b> (31)</summary>
+<summary><b>Medium</b> (32)</summary>
 
 | # | Problem | Solution |
 | --- | --- | --- |
@@ -76,6 +76,7 @@
 | 1111 | [Maximum Nesting Depth of Two Valid Parentheses Strings](https://leetcode.com/problems/maximum-nesting-depth-of-two-valid-parentheses-strings) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/1111-maximum-nesting-depth-of-two-valid-parentheses-strings/) · [TypeScript](https://github.com/w4ter-fox/LeetCode/tree/main/TypeScript/Medium/1111-maximum-nesting-depth-of-two-valid-parentheses-strings/) |
 | 1201 | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/1201-ugly-number-iii/) |
 | 1357 | [Apply Discount Every n Orders](https://leetcode.com/problems/apply-discount-every-n-orders) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/1357-apply-discount-every-n-orders/) · [TypeScript](https://github.com/w4ter-fox/LeetCode/tree/main/TypeScript/Medium/1357-apply-discount-every-n-orders/) |
+| 1992 | [Find All Groups of Farmland](https://leetcode.com/problems/find-all-groups-of-farmland) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/1992-find-all-groups-of-farmland/) |
 | 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) |
 | 2256 | [Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/2256-minimum-average-difference/) |
 | 3561 | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/3561-resulting-string-after-adjacent-removals/) |
