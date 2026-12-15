@@ -120,6 +120,7 @@
 | [0035-search-insert-position](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0035-search-insert-position/) | Easy |
 | [0036-valid-sudoku](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0036-valid-sudoku/) | Medium |
 | [0042-trapping-rain-water](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/0042-trapping-rain-water/) | Hard |
+| [0053-maximum-subarray](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0053-maximum-subarray/) | Medium |
 | [0064-minimum-path-sum](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0064-minimum-path-sum/) | Medium |
 | [0074-search-a-2d-matrix](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0074-search-a-2d-matrix/) | Medium |
 | [0088-merge-sorted-array](https://github.com/w4ter-fox/LeetCode/tree/main/TypeScript/Easy/0088-merge-sorted-array/) | Easy |
@@ -271,6 +272,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/0042-trapping-rain-water/) | Hard |
+| [0053-maximum-subarray](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0053-maximum-subarray/) | Medium |
 | [0064-minimum-path-sum](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0064-minimum-path-sum/) | Medium |
 | [0120-triangle](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0120-triangle/) | Medium |
 | [0124-binary-tree-maximum-path-sum](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/0124-binary-tree-maximum-path-sum/) | Hard |
@@ -438,6 +440,7 @@
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0053-maximum-subarray](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0053-maximum-subarray/) | Medium |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0190-reverse-bits](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0190-reverse-bits/) | Easy |
 ## Shortest Path
