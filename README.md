@@ -2,8 +2,8 @@
 
 # LeetCode solutions
 
-<img src="https://img.shields.io/badge/solved-59-185FA5?style=flat-square" alt="solved">
-<img src="https://img.shields.io/badge/Python3-58-3B6D11?style=flat-square" alt="Python3">
+<img src="https://img.shields.io/badge/solved-60-185FA5?style=flat-square" alt="solved">
+<img src="https://img.shields.io/badge/Python3-59-3B6D11?style=flat-square" alt="Python3">
 <img src="https://img.shields.io/badge/TypeScript-12-3B6D11?style=flat-square" alt="TypeScript">
 
 </div>
@@ -12,7 +12,7 @@
 
 <p align="center">
 <img src="https://img.shields.io/badge/Easy-20-3B6D11?style=for-the-badge" alt="Easy">
-<img src="https://img.shields.io/badge/Medium-32-BA7517?style=for-the-badge" alt="Medium">
+<img src="https://img.shields.io/badge/Medium-33-BA7517?style=for-the-badge" alt="Medium">
 <img src="https://img.shields.io/badge/Hard-7-A32D2D?style=for-the-badge" alt="Hard">
 </p>
 
@@ -47,11 +47,12 @@
 </details>
 
 <details>
-<summary><b>Medium</b> (32)</summary>
+<summary><b>Medium</b> (33)</summary>
 
 | # | Problem | Solution |
 | --- | --- | --- |
 | 0006 | [Zigzag Conversion](https://leetcode.com/problems/zigzag-conversion) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0006-zigzag-conversion/) · [TypeScript](https://github.com/w4ter-fox/LeetCode/tree/main/TypeScript/Medium/0006-zigzag-conversion/) |
+| 0033 | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0033-search-in-rotated-sorted-array/) |
 | 0036 | [Valid Sudoku](https://leetcode.com/problems/valid-sudoku) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0036-valid-sudoku/) |
 | 0064 | [Minimum Path Sum](https://leetcode.com/problems/minimum-path-sum) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0064-minimum-path-sum/) · [TypeScript](https://github.com/w4ter-fox/LeetCode/tree/main/TypeScript/Medium/0064-minimum-path-sum/) |
 | 0074 | [Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0074-search-a-2d-matrix/) |
