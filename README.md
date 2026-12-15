@@ -133,6 +133,7 @@
 | [0380-insert-delete-getrandom-o1](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0380-insert-delete-getrandom-o1/) | Medium |
 | [0399-evaluate-division](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0399-evaluate-division/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0453-minimum-moves-to-equal-array-elements/) | Medium |
+| [0918-maximum-sum-circular-subarray](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0918-maximum-sum-circular-subarray/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/1357-apply-discount-every-n-orders/) | Medium |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/1431-kids-with-the-greatest-number-of-candies/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/1992-find-all-groups-of-farmland/) | Medium |
@@ -279,6 +280,7 @@
 | [0124-binary-tree-maximum-path-sum](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0139-word-break](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0139-word-break/) | Medium |
 | [0322-coin-change](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0322-coin-change/) | Medium |
+| [0918-maximum-sum-circular-subarray](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0918-maximum-sum-circular-subarray/) | Medium |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/3946-maximum-number-of-items-from-sale-i/) | Medium |
@@ -444,6 +446,7 @@
 | [0053-maximum-subarray](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0053-maximum-subarray/) | Medium |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0190-reverse-bits](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0190-reverse-bits/) | Easy |
+| [0918-maximum-sum-circular-subarray](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0918-maximum-sum-circular-subarray/) | Medium |
 ## Shortest Path
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -469,6 +472,14 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/0042-trapping-rain-water/) | Hard |
+## Queue
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0918-maximum-sum-circular-subarray](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0918-maximum-sum-circular-subarray/) | Medium |
+## Monotonic Queue
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0918-maximum-sum-circular-subarray](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0918-maximum-sum-circular-subarray/) | Medium |
 <!---LeetCode Topics End-->
 
 </details>
