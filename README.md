@@ -2,8 +2,8 @@
 
 # LeetCode solutions
 
-<img src="https://img.shields.io/badge/solved-62-185FA5?style=flat-square" alt="solved">
-<img src="https://img.shields.io/badge/Python3-61-3B6D11?style=flat-square" alt="Python3">
+<img src="https://img.shields.io/badge/solved-63-185FA5?style=flat-square" alt="solved">
+<img src="https://img.shields.io/badge/Python3-62-3B6D11?style=flat-square" alt="Python3">
 <img src="https://img.shields.io/badge/TypeScript-12-3B6D11?style=flat-square" alt="TypeScript">
 
 </div>
@@ -12,7 +12,7 @@
 
 <p align="center">
 <img src="https://img.shields.io/badge/Easy-20-3B6D11?style=for-the-badge" alt="Easy">
-<img src="https://img.shields.io/badge/Medium-35-BA7517?style=for-the-badge" alt="Medium">
+<img src="https://img.shields.io/badge/Medium-36-BA7517?style=for-the-badge" alt="Medium">
 <img src="https://img.shields.io/badge/Hard-7-A32D2D?style=for-the-badge" alt="Hard">
 </p>
 
@@ -47,7 +47,7 @@
 </details>
 
 <details>
-<summary><b>Medium</b> (35)</summary>
+<summary><b>Medium</b> (36)</summary>
 
 | # | Problem | Solution |
 | --- | --- | --- |
@@ -76,6 +76,7 @@
 | 0380 | [Insert Delete GetRandom O(1)](https://leetcode.com/problems/insert-delete-getrandom-o1) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0380-insert-delete-getrandom-o1/) |
 | 0399 | [Evaluate Division](https://leetcode.com/problems/evaluate-division) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0399-evaluate-division/) |
 | 0453 | [Minimum Moves to Equal Array Elements](https://leetcode.com/problems/minimum-moves-to-equal-array-elements) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0453-minimum-moves-to-equal-array-elements/) |
+| 0918 | [Maximum Sum Circular Subarray](https://leetcode.com/problems/maximum-sum-circular-subarray) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0918-maximum-sum-circular-subarray/) |
 | 1111 | [Maximum Nesting Depth of Two Valid Parentheses Strings](https://leetcode.com/problems/maximum-nesting-depth-of-two-valid-parentheses-strings) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/1111-maximum-nesting-depth-of-two-valid-parentheses-strings/) · [TypeScript](https://github.com/w4ter-fox/LeetCode/tree/main/TypeScript/Medium/1111-maximum-nesting-depth-of-two-valid-parentheses-strings/) |
 | 1201 | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/1201-ugly-number-iii/) |
 | 1357 | [Apply Discount Every n Orders](https://leetcode.com/problems/apply-discount-every-n-orders) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/1357-apply-discount-every-n-orders/) · [TypeScript](https://github.com/w4ter-fox/LeetCode/tree/main/TypeScript/Medium/1357-apply-discount-every-n-orders/) |
