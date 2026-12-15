@@ -113,6 +113,7 @@
 | [0027-remove-element](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0027-remove-element/) | Easy |
 | [0035-search-insert-position](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0035-search-insert-position/) | Easy |
 | [0036-valid-sudoku](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0036-valid-sudoku/) | Medium |
+| [0042-trapping-rain-water](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/0042-trapping-rain-water/) | Hard |
 | [0064-minimum-path-sum](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0064-minimum-path-sum/) | Medium |
 | [0074-search-a-2d-matrix](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0074-search-a-2d-matrix/) | Medium |
 | [0088-merge-sorted-array](https://github.com/w4ter-fox/LeetCode/tree/main/TypeScript/Easy/0088-merge-sorted-array/) | Easy |
@@ -163,6 +164,7 @@
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0042-trapping-rain-water](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/0042-trapping-rain-water/) | Hard |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0114-flatten-binary-tree-to-linked-list/) | Medium |
 | [0173-binary-search-tree-iterator](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0173-binary-search-tree-iterator/) | Medium |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/1111-maximum-nesting-depth-of-two-valid-parentheses-strings/) | Medium |
@@ -262,6 +264,7 @@
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0042-trapping-rain-water](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/0042-trapping-rain-water/) | Hard |
 | [0064-minimum-path-sum](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0064-minimum-path-sum/) | Medium |
 | [0120-triangle](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0120-triangle/) | Medium |
 | [0124-binary-tree-maximum-path-sum](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/0124-binary-tree-maximum-path-sum/) | Hard |
@@ -305,6 +308,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0027-remove-element](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0027-remove-element/) | Easy |
+| [0042-trapping-rain-water](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/0042-trapping-rain-water/) | Hard |
 | [0088-merge-sorted-array](https://github.com/w4ter-fox/LeetCode/tree/main/TypeScript/Easy/0088-merge-sorted-array/) | Easy |
 | [3983-subsequence-after-one-replacement](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/3983-subsequence-after-one-replacement/) | Medium |
 ## Sorting
@@ -449,6 +453,10 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0207-course-schedule/) | Medium |
+## Monotonic Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0042-trapping-rain-water](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/0042-trapping-rain-water/) | Hard |
 <!---LeetCode Topics End-->
 
 </details>
