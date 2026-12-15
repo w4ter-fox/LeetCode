@@ -115,6 +115,7 @@
 | [0001-two-sum](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0001-two-sum/) | Easy |
 | [0027-remove-element](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0027-remove-element/) | Easy |
 | [0033-search-in-rotated-sorted-array](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0033-search-in-rotated-sorted-array/) | Medium |
+| [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
 | [0035-search-insert-position](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0035-search-insert-position/) | Easy |
 | [0036-valid-sudoku](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0036-valid-sudoku/) | Medium |
 | [0042-trapping-rain-water](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/0042-trapping-rain-water/) | Hard |
@@ -293,6 +294,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0033-search-in-rotated-sorted-array/) | Medium |
+| [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
 | [0035-search-insert-position](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0035-search-insert-position/) | Easy |
 | [0074-search-a-2d-matrix](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0074-search-a-2d-matrix/) | Medium |
 | [0098-validate-binary-search-tree](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0098-validate-binary-search-tree/) | Medium |
