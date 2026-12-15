@@ -2,8 +2,8 @@
 
 # LeetCode solutions
 
-<img src="https://img.shields.io/badge/solved-57-185FA5?style=flat-square" alt="solved">
-<img src="https://img.shields.io/badge/Python3-56-3B6D11?style=flat-square" alt="Python3">
+<img src="https://img.shields.io/badge/solved-58-185FA5?style=flat-square" alt="solved">
+<img src="https://img.shields.io/badge/Python3-57-3B6D11?style=flat-square" alt="Python3">
 <img src="https://img.shields.io/badge/TypeScript-12-3B6D11?style=flat-square" alt="TypeScript">
 
 </div>
@@ -13,7 +13,7 @@
 <p align="center">
 <img src="https://img.shields.io/badge/Easy-20-3B6D11?style=for-the-badge" alt="Easy">
 <img src="https://img.shields.io/badge/Medium-32-BA7517?style=for-the-badge" alt="Medium">
-<img src="https://img.shields.io/badge/Hard-5-A32D2D?style=for-the-badge" alt="Hard">
+<img src="https://img.shields.io/badge/Hard-6-A32D2D?style=for-the-badge" alt="Hard">
 </p>
 
 ## Problems by difficulty
@@ -87,10 +87,11 @@
 </details>
 
 <details>
-<summary><b>Hard</b> (5)</summary>
+<summary><b>Hard</b> (6)</summary>
 
 | # | Problem | Solution |
 | --- | --- | --- |
+| 0042 | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/0042-trapping-rain-water/) |
 | 0124 | [Binary Tree Maximum Path Sum](https://leetcode.com/problems/binary-tree-maximum-path-sum) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/0124-binary-tree-maximum-path-sum/) |
 | 0135 | [Candy](https://leetcode.com/problems/candy) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/0135-candy/) |
 | 2076 | [Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/2076-process-restricted-friend-requests/) |
