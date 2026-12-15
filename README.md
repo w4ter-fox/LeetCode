@@ -125,6 +125,7 @@
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/1357-apply-discount-every-n-orders/) | Medium |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/1431-kids-with-the-greatest-number-of-candies/) | Easy |
+| [1992-find-all-groups-of-farmland](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/1992-find-all-groups-of-farmland/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/2097-valid-arrangement-of-pairs/) | Hard |
 | [2256-minimum-average-difference](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/2256-minimum-average-difference/) | Medium |
@@ -205,6 +206,7 @@
 | [0543-diameter-of-binary-tree](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0543-diameter-of-binary-tree/) | Easy |
 | [0637-average-of-levels-in-binary-tree](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0637-average-of-levels-in-binary-tree/) | Easy |
 | [0872-leaf-similar-trees](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0872-leaf-similar-trees/) | Easy |
+| [1992-find-all-groups-of-farmland](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/1992-find-all-groups-of-farmland/) | Medium |
 | [2097-valid-arrangement-of-pairs](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/2097-valid-arrangement-of-pairs/) | Hard |
 ## Binary Tree
 | Problem Name | Difficulty |
@@ -240,6 +242,7 @@
 | [0322-coin-change](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0322-coin-change/) | Medium |
 | [0399-evaluate-division](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0399-evaluate-division/) | Medium |
 | [0637-average-of-levels-in-binary-tree](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0637-average-of-levels-in-binary-tree/) | Easy |
+| [1992-find-all-groups-of-farmland](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/1992-find-all-groups-of-farmland/) | Medium |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -368,6 +371,7 @@
 | [0036-valid-sudoku](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0036-valid-sudoku/) | Medium |
 | [0064-minimum-path-sum](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0064-minimum-path-sum/) | Medium |
 | [0074-search-a-2d-matrix](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0074-search-a-2d-matrix/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/1992-find-all-groups-of-farmland/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/2088-count-fertile-pyramids-in-a-land/) | Hard |
 ## Trie
 | Problem Name | Difficulty |
