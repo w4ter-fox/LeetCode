@@ -141,6 +141,7 @@
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/2097-valid-arrangement-of-pairs/) | Hard |
 | [2256-minimum-average-difference](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/2256-minimum-average-difference/) | Medium |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/3946-maximum-number-of-items-from-sale-i/) | Medium |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/3947-maximum-number-of-items-from-sale-ii/) | Medium |
 ## Hash Table
@@ -481,6 +482,10 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0918-maximum-sum-circular-subarray](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0918-maximum-sum-circular-subarray/) | Medium |
+## Enumeration
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
 <!---LeetCode Topics End-->
 
 </details>
