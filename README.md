@@ -2,8 +2,8 @@
 
 # LeetCode solutions
 
-<img src="https://img.shields.io/badge/solved-63-185FA5?style=flat-square" alt="solved">
-<img src="https://img.shields.io/badge/Python3-62-3B6D11?style=flat-square" alt="Python3">
+<img src="https://img.shields.io/badge/solved-64-185FA5?style=flat-square" alt="solved">
+<img src="https://img.shields.io/badge/Python3-63-3B6D11?style=flat-square" alt="Python3">
 <img src="https://img.shields.io/badge/TypeScript-12-3B6D11?style=flat-square" alt="TypeScript">
 
 </div>
@@ -12,7 +12,7 @@
 
 <p align="center">
 <img src="https://img.shields.io/badge/Easy-20-3B6D11?style=for-the-badge" alt="Easy">
-<img src="https://img.shields.io/badge/Medium-36-BA7517?style=for-the-badge" alt="Medium">
+<img src="https://img.shields.io/badge/Medium-37-BA7517?style=for-the-badge" alt="Medium">
 <img src="https://img.shields.io/badge/Hard-7-A32D2D?style=for-the-badge" alt="Hard">
 </p>
 
@@ -47,7 +47,7 @@
 </details>
 
 <details>
-<summary><b>Medium</b> (36)</summary>
+<summary><b>Medium</b> (37)</summary>
 
 | # | Problem | Solution |
 | --- | --- | --- |
@@ -84,6 +84,7 @@
 | 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) |
 | 2256 | [Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/2256-minimum-average-difference/) |
 | 3561 | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/3561-resulting-string-after-adjacent-removals/) |
+| 3872 | [Longest Arithmetic Sequence After Changing At Most One Element](https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) |
 | 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/3946-maximum-number-of-items-from-sale-i/) |
 | 3947 | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/3947-maximum-number-of-items-from-sale-ii/) · [TypeScript](https://github.com/w4ter-fox/LeetCode/tree/main/TypeScript/Medium/3947-maximum-number-of-items-from-sale-ii/) |
 | 3983 | [Subsequence After One Replacement](https://leetcode.com/problems/subsequence-after-one-replacement) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/3983-subsequence-after-one-replacement/) |
