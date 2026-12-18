@@ -2,8 +2,8 @@
 
 # LeetCode solutions
 
-<img src="https://img.shields.io/badge/solved-64-185FA5?style=flat-square" alt="solved">
-<img src="https://img.shields.io/badge/Python3-63-3B6D11?style=flat-square" alt="Python3">
+<img src="https://img.shields.io/badge/solved-65-185FA5?style=flat-square" alt="solved">
+<img src="https://img.shields.io/badge/Python3-64-3B6D11?style=flat-square" alt="Python3">
 <img src="https://img.shields.io/badge/TypeScript-12-3B6D11?style=flat-square" alt="TypeScript">
 
 </div>
@@ -13,7 +13,7 @@
 <p align="center">
 <img src="https://img.shields.io/badge/Easy-20-3B6D11?style=for-the-badge" alt="Easy">
 <img src="https://img.shields.io/badge/Medium-37-BA7517?style=for-the-badge" alt="Medium">
-<img src="https://img.shields.io/badge/Hard-7-A32D2D?style=for-the-badge" alt="Hard">
+<img src="https://img.shields.io/badge/Hard-8-A32D2D?style=for-the-badge" alt="Hard">
 </p>
 
 ## Problems by difficulty
@@ -92,7 +92,7 @@
 </details>
 
 <details>
-<summary><b>Hard</b> (7)</summary>
+<summary><b>Hard</b> (8)</summary>
 
 | # | Problem | Solution |
 | --- | --- | --- |
@@ -103,6 +103,7 @@
 | 2076 | [Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/2076-process-restricted-friend-requests/) |
 | 2088 | [Count Fertile Pyramids in a Land](https://leetcode.com/problems/count-fertile-pyramids-in-a-land) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/2088-count-fertile-pyramids-in-a-land/) |
 | 2097 | [Valid Arrangement of Pairs](https://leetcode.com/problems/valid-arrangement-of-pairs) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/2097-valid-arrangement-of-pairs/) |
+| 3500 | [Minimum Cost to Divide Array Into Subarrays](https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/3500-minimum-cost-to-divide-array-into-subarrays/) |
 
 </details>
 
