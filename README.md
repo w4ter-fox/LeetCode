@@ -2,8 +2,8 @@
 
 # LeetCode solutions
 
-<img src="https://img.shields.io/badge/solved-65-185FA5?style=flat-square" alt="solved">
-<img src="https://img.shields.io/badge/Python3-64-3B6D11?style=flat-square" alt="Python3">
+<img src="https://img.shields.io/badge/solved-66-185FA5?style=flat-square" alt="solved">
+<img src="https://img.shields.io/badge/Python3-65-3B6D11?style=flat-square" alt="Python3">
 <img src="https://img.shields.io/badge/TypeScript-12-3B6D11?style=flat-square" alt="TypeScript">
 
 </div>
@@ -11,7 +11,7 @@
 ## Progress
 
 <p align="center">
-<img src="https://img.shields.io/badge/Easy-20-3B6D11?style=for-the-badge" alt="Easy">
+<img src="https://img.shields.io/badge/Easy-21-3B6D11?style=for-the-badge" alt="Easy">
 <img src="https://img.shields.io/badge/Medium-37-BA7517?style=for-the-badge" alt="Medium">
 <img src="https://img.shields.io/badge/Hard-8-A32D2D?style=for-the-badge" alt="Hard">
 </p>
@@ -19,7 +19,7 @@
 ## Problems by difficulty
 
 <details>
-<summary><b>Easy</b> (20)</summary>
+<summary><b>Easy</b> (21)</summary>
 
 | # | Problem | Solution |
 | --- | --- | --- |
@@ -41,6 +41,7 @@
 | 1071 | [Greatest Common Divisor of Strings](https://leetcode.com/problems/greatest-common-divisor-of-strings) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/1071-greatest-common-divisor-of-strings/) |
 | 1431 | [Kids With the Greatest Number of Candies](https://leetcode.com/problems/kids-with-the-greatest-number-of-candies) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/1431-kids-with-the-greatest-number-of-candies/) · [TypeScript](https://github.com/w4ter-fox/LeetCode/tree/main/TypeScript/Easy/1431-kids-with-the-greatest-number-of-candies/) |
 | 1844 | [Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/1844-replace-all-digits-with-characters/) · [TypeScript](https://github.com/w4ter-fox/LeetCode/tree/main/TypeScript/Easy/1844-replace-all-digits-with-characters/) |
+| 1961 | [Check If String Is a Prefix of Array](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/1961-check-if-string-is-a-prefix-of-array/) |
 | 2652 | [Sum Multiples](https://leetcode.com/problems/sum-multiples) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/2652-sum-multiples/) |
 | 3360 | [Stone Removal Game](https://leetcode.com/problems/stone-removal-game) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/3360-stone-removal-game/) |
 
