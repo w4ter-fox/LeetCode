@@ -2,8 +2,8 @@
 
 # LeetCode solutions
 
-<img src="https://img.shields.io/badge/solved-69-185FA5?style=flat-square" alt="solved">
-<img src="https://img.shields.io/badge/Python3-68-3B6D11?style=flat-square" alt="Python3">
+<img src="https://img.shields.io/badge/solved-70-185FA5?style=flat-square" alt="solved">
+<img src="https://img.shields.io/badge/Python3-69-3B6D11?style=flat-square" alt="Python3">
 <img src="https://img.shields.io/badge/TypeScript-12-3B6D11?style=flat-square" alt="TypeScript">
 
 </div>
@@ -13,7 +13,7 @@
 <p align="center">
 <img src="https://img.shields.io/badge/Easy-21-3B6D11?style=for-the-badge" alt="Easy">
 <img src="https://img.shields.io/badge/Medium-39-BA7517?style=for-the-badge" alt="Medium">
-<img src="https://img.shields.io/badge/Hard-9-A32D2D?style=for-the-badge" alt="Hard">
+<img src="https://img.shields.io/badge/Hard-10-A32D2D?style=for-the-badge" alt="Hard">
 </p>
 
 ## Problems by difficulty
@@ -95,7 +95,7 @@
 </details>
 
 <details>
-<summary><b>Hard</b> (9)</summary>
+<summary><b>Hard</b> (10)</summary>
 
 | # | Problem | Solution |
 | --- | --- | --- |
@@ -103,6 +103,7 @@
 | 0076 | [Minimum Window Substring](https://leetcode.com/problems/minimum-window-substring) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/0076-minimum-window-substring/) |
 | 0124 | [Binary Tree Maximum Path Sum](https://leetcode.com/problems/binary-tree-maximum-path-sum) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/0124-binary-tree-maximum-path-sum/) |
 | 0135 | [Candy](https://leetcode.com/problems/candy) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/0135-candy/) |
+| 0212 | [Word Search II](https://leetcode.com/problems/word-search-ii) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/0212-word-search-ii/) |
 | 2076 | [Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/2076-process-restricted-friend-requests/) |
 | 2088 | [Count Fertile Pyramids in a Land](https://leetcode.com/problems/count-fertile-pyramids-in-a-land) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/2088-count-fertile-pyramids-in-a-land/) |
 | 2097 | [Valid Arrangement of Pairs](https://leetcode.com/problems/valid-arrangement-of-pairs) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/2097-valid-arrangement-of-pairs/) |
