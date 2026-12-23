@@ -161,6 +161,7 @@
 | [0205-isomorphic-strings](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0205-isomorphic-strings/) | Easy |
 | [0380-insert-delete-getrandom-o1](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0380-insert-delete-getrandom-o1/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/1357-apply-discount-every-n-orders/) | Medium |
+| [2262-total-appeal-of-a-string](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/2262-total-appeal-of-a-string/) | Hard |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -174,6 +175,7 @@
 | [1844-replace-all-digits-with-characters](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/1844-replace-all-digits-with-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
+| [2262-total-appeal-of-a-string](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/2262-total-appeal-of-a-string/) | Hard |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3983-subsequence-after-one-replacement](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/3983-subsequence-after-one-replacement/) | Medium |
 ## Linked List
@@ -294,6 +296,7 @@
 | [0918-maximum-sum-circular-subarray](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0918-maximum-sum-circular-subarray/) | Medium |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/2088-count-fertile-pyramids-in-a-land/) | Hard |
+| [2262-total-appeal-of-a-string](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/2262-total-appeal-of-a-string/) | Hard |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/3946-maximum-number-of-items-from-sale-i/) | Medium |
 ## Greedy
