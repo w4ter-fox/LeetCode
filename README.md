@@ -136,6 +136,7 @@
 | [0120-triangle](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0120-triangle/) | Medium |
 | [0135-candy](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/0135-candy/) | Hard |
 | [0139-word-break](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0139-word-break/) | Medium |
+| [0212-word-search-ii](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/0212-word-search-ii/) | Hard |
 | [0322-coin-change](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0322-coin-change/) | Medium |
 | [0380-insert-delete-getrandom-o1](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0380-insert-delete-getrandom-o1/) | Medium |
 | [0399-evaluate-division](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0399-evaluate-division/) | Medium |
@@ -171,6 +172,7 @@
 | [0058-length-of-last-word](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0058-length-of-last-word/) | Easy |
 | [0139-word-break](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0139-word-break/) | Medium |
 | [0205-isomorphic-strings](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0205-isomorphic-strings/) | Easy |
+| [0212-word-search-ii](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/0212-word-search-ii/) | Hard |
 | [0399-evaluate-division](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0399-evaluate-division/) | Medium |
 | [1071-greatest-common-divisor-of-strings](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/1071-greatest-common-divisor-of-strings/) | Easy |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/1111-maximum-nesting-depth-of-two-valid-parentheses-strings/) | Medium |
@@ -407,12 +409,14 @@
 | [0036-valid-sudoku](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0036-valid-sudoku/) | Medium |
 | [0064-minimum-path-sum](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0064-minimum-path-sum/) | Medium |
 | [0074-search-a-2d-matrix](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0074-search-a-2d-matrix/) | Medium |
+| [0212-word-search-ii](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/0212-word-search-ii/) | Hard |
 | [1992-find-all-groups-of-farmland](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/1992-find-all-groups-of-farmland/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/2088-count-fertile-pyramids-in-a-land/) | Hard |
 ## Trie
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0139-word-break](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0139-word-break/) | Medium |
+| [0212-word-search-ii](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/0212-word-search-ii/) | Hard |
 ## Memoization
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -508,6 +512,10 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
+## Backtracking
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0212-word-search-ii](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/0212-word-search-ii/) | Hard |
 <!---LeetCode Topics End-->
 
 </details>
