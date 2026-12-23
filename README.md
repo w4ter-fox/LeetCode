@@ -2,8 +2,8 @@
 
 # LeetCode solutions
 
-<img src="https://img.shields.io/badge/solved-68-185FA5?style=flat-square" alt="solved">
-<img src="https://img.shields.io/badge/Python3-67-3B6D11?style=flat-square" alt="Python3">
+<img src="https://img.shields.io/badge/solved-69-185FA5?style=flat-square" alt="solved">
+<img src="https://img.shields.io/badge/Python3-68-3B6D11?style=flat-square" alt="Python3">
 <img src="https://img.shields.io/badge/TypeScript-12-3B6D11?style=flat-square" alt="TypeScript">
 
 </div>
@@ -12,7 +12,7 @@
 
 <p align="center">
 <img src="https://img.shields.io/badge/Easy-21-3B6D11?style=for-the-badge" alt="Easy">
-<img src="https://img.shields.io/badge/Medium-38-BA7517?style=for-the-badge" alt="Medium">
+<img src="https://img.shields.io/badge/Medium-39-BA7517?style=for-the-badge" alt="Medium">
 <img src="https://img.shields.io/badge/Hard-9-A32D2D?style=for-the-badge" alt="Hard">
 </p>
 
@@ -48,7 +48,7 @@
 </details>
 
 <details>
-<summary><b>Medium</b> (38)</summary>
+<summary><b>Medium</b> (39)</summary>
 
 | # | Problem | Solution |
 | --- | --- | --- |
@@ -70,6 +70,7 @@
 | 0199 | [Binary Tree Right Side View](https://leetcode.com/problems/binary-tree-right-side-view/) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0199-binary-tree-right-side-view/) |
 | 0207 | [Course Schedule](https://leetcode.com/problems/course-schedule) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0207-course-schedule/) |
 | 0210 | [Course Schedule II](https://leetcode.com/problems/course-schedule-ii) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0210-course-schedule-ii/) |
+| 0211 | [Design Add and Search Words Data Structure](https://leetcode.com/problems/design-add-and-search-words-data-structure) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0211-design-add-and-search-words-data-structure/) |
 | 0222 | [Count Complete Tree Nodes](https://leetcode.com/problems/count-complete-tree-nodes) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0222-count-complete-tree-nodes/) |
 | 0230 | [Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0230-kth-smallest-element-in-a-bst/) |
 | 0236 | [Lowest Common Ancestor of a Binary Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0236-lowest-common-ancestor-of-a-binary-tree/) · [TypeScript](https://github.com/w4ter-fox/LeetCode/tree/main/TypeScript/Medium/0236-lowest-common-ancestor-of-a-binary-tree/) |
