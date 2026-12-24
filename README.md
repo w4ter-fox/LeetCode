@@ -277,6 +277,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0009-palindrome-number](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0009-palindrome-number/) | Easy |
+| [0319-bulb-switcher](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0319-bulb-switcher/) | Medium |
 | [0380-insert-delete-getrandom-o1](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0380-insert-delete-getrandom-o1/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [1071-greatest-common-divisor-of-strings](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/1071-greatest-common-divisor-of-strings/) | Easy |
@@ -517,6 +518,10 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0212-word-search-ii](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/0212-word-search-ii/) | Hard |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
 
 </details>
