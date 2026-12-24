@@ -2,8 +2,8 @@
 
 # LeetCode solutions
 
-<img src="https://img.shields.io/badge/solved-70-185FA5?style=flat-square" alt="solved">
-<img src="https://img.shields.io/badge/Python3-69-3B6D11?style=flat-square" alt="Python3">
+<img src="https://img.shields.io/badge/solved-71-185FA5?style=flat-square" alt="solved">
+<img src="https://img.shields.io/badge/Python3-70-3B6D11?style=flat-square" alt="Python3">
 <img src="https://img.shields.io/badge/TypeScript-12-3B6D11?style=flat-square" alt="TypeScript">
 
 </div>
@@ -12,7 +12,7 @@
 
 <p align="center">
 <img src="https://img.shields.io/badge/Easy-21-3B6D11?style=for-the-badge" alt="Easy">
-<img src="https://img.shields.io/badge/Medium-39-BA7517?style=for-the-badge" alt="Medium">
+<img src="https://img.shields.io/badge/Medium-40-BA7517?style=for-the-badge" alt="Medium">
 <img src="https://img.shields.io/badge/Hard-10-A32D2D?style=for-the-badge" alt="Hard">
 </p>
 
@@ -48,7 +48,7 @@
 </details>
 
 <details>
-<summary><b>Medium</b> (39)</summary>
+<summary><b>Medium</b> (40)</summary>
 
 | # | Problem | Solution |
 | --- | --- | --- |
@@ -74,6 +74,7 @@
 | 0222 | [Count Complete Tree Nodes](https://leetcode.com/problems/count-complete-tree-nodes) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0222-count-complete-tree-nodes/) |
 | 0230 | [Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0230-kth-smallest-element-in-a-bst/) |
 | 0236 | [Lowest Common Ancestor of a Binary Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0236-lowest-common-ancestor-of-a-binary-tree/) · [TypeScript](https://github.com/w4ter-fox/LeetCode/tree/main/TypeScript/Medium/0236-lowest-common-ancestor-of-a-binary-tree/) |
+| 0319 | [Bulb Switcher](https://leetcode.com/problems/bulb-switcher) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0319-bulb-switcher/) |
 | 0322 | [Coin Change](https://leetcode.com/problems/coin-change) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0322-coin-change/) |
 | 0380 | [Insert Delete GetRandom O(1)](https://leetcode.com/problems/insert-delete-getrandom-o1) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0380-insert-delete-getrandom-o1/) |
 | 0399 | [Evaluate Division](https://leetcode.com/problems/evaluate-division) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0399-evaluate-division/) |
