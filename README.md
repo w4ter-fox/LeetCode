@@ -236,6 +236,7 @@
 | [0399-evaluate-division](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0399-evaluate-division/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0543-diameter-of-binary-tree/) | Easy |
 | [0637-average-of-levels-in-binary-tree](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0637-average-of-levels-in-binary-tree/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0672-bulb-switcher-ii/) | Medium |
 | [0872-leaf-similar-trees](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0872-leaf-similar-trees/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/1992-find-all-groups-of-farmland/) | Medium |
 | [2097-valid-arrangement-of-pairs](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/2097-valid-arrangement-of-pairs/) | Hard |
@@ -273,6 +274,7 @@
 | [0322-coin-change](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0322-coin-change/) | Medium |
 | [0399-evaluate-division](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0399-evaluate-division/) | Medium |
 | [0637-average-of-levels-in-binary-tree](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0637-average-of-levels-in-binary-tree/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0672-bulb-switcher-ii/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/1992-find-all-groups-of-farmland/) | Medium |
 ## Math
 | Problem Name | Difficulty |
@@ -281,6 +283,7 @@
 | [0319-bulb-switcher](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0319-bulb-switcher/) | Medium |
 | [0380-insert-delete-getrandom-o1](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0380-insert-delete-getrandom-o1/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0453-minimum-moves-to-equal-array-elements/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0672-bulb-switcher-ii/) | Medium |
 | [1071-greatest-common-divisor-of-strings](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/1071-greatest-common-divisor-of-strings/) | Easy |
 | [1201-ugly-number-iii](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/1201-ugly-number-iii/) | Medium |
 | [2652-sum-multiples](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/2652-sum-multiples/) | Easy |
@@ -461,6 +464,7 @@
 | ------- | ------- |
 | [0190-reverse-bits](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0190-reverse-bits/) | Easy |
 | [0222-count-complete-tree-nodes](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0222-count-complete-tree-nodes/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0672-bulb-switcher-ii/) | Medium |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
