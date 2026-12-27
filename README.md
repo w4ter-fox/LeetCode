@@ -2,8 +2,8 @@
 
 # LeetCode solutions
 
-<img src="https://img.shields.io/badge/solved-72-185FA5?style=flat-square" alt="solved">
-<img src="https://img.shields.io/badge/Python3-71-3B6D11?style=flat-square" alt="Python3">
+<img src="https://img.shields.io/badge/solved-73-185FA5?style=flat-square" alt="solved">
+<img src="https://img.shields.io/badge/Python3-72-3B6D11?style=flat-square" alt="Python3">
 <img src="https://img.shields.io/badge/TypeScript-12-3B6D11?style=flat-square" alt="TypeScript">
 
 </div>
@@ -11,7 +11,7 @@
 ## Progress
 
 <p align="center">
-<img src="https://img.shields.io/badge/Easy-21-3B6D11?style=for-the-badge" alt="Easy">
+<img src="https://img.shields.io/badge/Easy-22-3B6D11?style=for-the-badge" alt="Easy">
 <img src="https://img.shields.io/badge/Medium-41-BA7517?style=for-the-badge" alt="Medium">
 <img src="https://img.shields.io/badge/Hard-10-A32D2D?style=for-the-badge" alt="Hard">
 </p>
@@ -19,7 +19,7 @@
 ## Problems by difficulty
 
 <details>
-<summary><b>Easy</b> (21)</summary>
+<summary><b>Easy</b> (22)</summary>
 
 | # | Problem | Solution |
 | --- | --- | --- |
@@ -44,6 +44,7 @@
 | 1961 | [Check If String Is a Prefix of Array](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/1961-check-if-string-is-a-prefix-of-array/) |
 | 2652 | [Sum Multiples](https://leetcode.com/problems/sum-multiples) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/2652-sum-multiples/) |
 | 3360 | [Stone Removal Game](https://leetcode.com/problems/stone-removal-game) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/3360-stone-removal-game/) |
+| 3894 | [Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/3894-traffic-signal-color/) |
 
 </details>
 
