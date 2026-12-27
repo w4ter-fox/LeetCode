@@ -184,6 +184,7 @@
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2262-total-appeal-of-a-string](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/2262-total-appeal-of-a-string/) | Hard |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/3561-resulting-string-after-adjacent-removals/) | Medium |
+| [3894-traffic-signal-color](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/3894-traffic-signal-color/) | Easy |
 | [3983-subsequence-after-one-replacement](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/3983-subsequence-after-one-replacement/) | Medium |
 ## Linked List
 | Problem Name | Difficulty |
@@ -289,11 +290,13 @@
 | [1201-ugly-number-iii](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/1201-ugly-number-iii/) | Medium |
 | [2652-sum-multiples](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/2652-sum-multiples/) | Easy |
 | [3360-stone-removal-game](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/3360-stone-removal-game/) | Easy |
+| [3894-traffic-signal-color](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/3894-traffic-signal-color/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3360-stone-removal-game](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/3360-stone-removal-game/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/3561-resulting-string-after-adjacent-removals/) | Medium |
+| [3894-traffic-signal-color](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/3894-traffic-signal-color/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
