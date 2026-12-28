@@ -158,6 +158,7 @@
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/3946-maximum-number-of-items-from-sale-i/) | Medium |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/3947-maximum-number-of-items-from-sale-ii/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -475,6 +476,7 @@
 | ------- | ------- |
 | [2256-minimum-average-difference](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/2256-minimum-average-difference/) | Medium |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
