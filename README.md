@@ -151,6 +151,7 @@
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/1431-kids-with-the-greatest-number-of-candies/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/1992-find-all-groups-of-farmland/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/2097-valid-arrangement-of-pairs/) | Hard |
 | [2104-sum-of-subarray-ranges](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/2104-sum-of-subarray-ranges/) | Medium |
@@ -170,6 +171,7 @@
 | [0205-isomorphic-strings](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0205-isomorphic-strings/) | Easy |
 | [0380-insert-delete-getrandom-o1](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0380-insert-delete-getrandom-o1/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/1357-apply-discount-every-n-orders/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2262-total-appeal-of-a-string](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/2262-total-appeal-of-a-string/) | Hard |
 ## String
 | Problem Name | Difficulty |
@@ -184,6 +186,7 @@
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/1111-maximum-nesting-depth-of-two-valid-parentheses-strings/) | Medium |
 | [1844-replace-all-digits-with-characters](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/1844-replace-all-digits-with-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2262-total-appeal-of-a-string](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/2262-total-appeal-of-a-string/) | Hard |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/3561-resulting-string-after-adjacent-removals/) | Medium |
@@ -535,6 +538,10 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0319-bulb-switcher](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0319-bulb-switcher/) | Medium |
+## Counting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/2053-kth-distinct-string-in-an-array/) | Easy |
 <!---LeetCode Topics End-->
 
 </details>
