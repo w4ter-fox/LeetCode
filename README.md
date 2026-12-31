@@ -382,6 +382,7 @@
 | [0207-course-schedule](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0210-course-schedule-ii/) | Medium |
 | [0399-evaluate-division](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0399-evaluate-division/) | Medium |
+| [1791-find-center-of-star-graph](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/1791-find-center-of-star-graph/) | Easy |
 | [2076-process-restricted-friend-requests](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/2076-process-restricted-friend-requests/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/2097-valid-arrangement-of-pairs/) | Hard |
 ## Design
