@@ -2,8 +2,8 @@
 
 # LeetCode solutions
 
-<img src="https://img.shields.io/badge/solved-75-185FA5?style=flat-square" alt="solved">
-<img src="https://img.shields.io/badge/Python3-74-3B6D11?style=flat-square" alt="Python3">
+<img src="https://img.shields.io/badge/solved-78-185FA5?style=flat-square" alt="solved">
+<img src="https://img.shields.io/badge/Python3-77-3B6D11?style=flat-square" alt="Python3">
 <img src="https://img.shields.io/badge/TypeScript-12-3B6D11?style=flat-square" alt="TypeScript">
 
 </div>
@@ -11,15 +11,15 @@
 ## Progress
 
 <p align="center">
-<img src="https://img.shields.io/badge/Easy-23-3B6D11?style=for-the-badge" alt="Easy">
-<img src="https://img.shields.io/badge/Medium-42-BA7517?style=for-the-badge" alt="Medium">
+<img src="https://img.shields.io/badge/Easy-25-3B6D11?style=for-the-badge" alt="Easy">
+<img src="https://img.shields.io/badge/Medium-43-BA7517?style=for-the-badge" alt="Medium">
 <img src="https://img.shields.io/badge/Hard-10-A32D2D?style=for-the-badge" alt="Hard">
 </p>
 
 ## Problems by difficulty
 
 <details>
-<summary><b>Easy</b> (23)</summary>
+<summary><b>Easy</b> (25)</summary>
 
 | # | Problem | Solution |
 | --- | --- | --- |
@@ -40,17 +40,19 @@
 | 0872 | [Leaf-Similar Trees](https://leetcode.com/problems/leaf-similar-trees) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0872-leaf-similar-trees/) |
 | 1071 | [Greatest Common Divisor of Strings](https://leetcode.com/problems/greatest-common-divisor-of-strings) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/1071-greatest-common-divisor-of-strings/) |
 | 1431 | [Kids With the Greatest Number of Candies](https://leetcode.com/problems/kids-with-the-greatest-number-of-candies) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/1431-kids-with-the-greatest-number-of-candies/) · [TypeScript](https://github.com/w4ter-fox/LeetCode/tree/main/TypeScript/Easy/1431-kids-with-the-greatest-number-of-candies/) |
+| 1791 | [Find Center of Star Graph](https://leetcode.com/problems/find-center-of-star-graph) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/1791-find-center-of-star-graph/) |
 | 1844 | [Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/1844-replace-all-digits-with-characters/) · [TypeScript](https://github.com/w4ter-fox/LeetCode/tree/main/TypeScript/Easy/1844-replace-all-digits-with-characters/) |
 | 1961 | [Check If String Is a Prefix of Array](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/1961-check-if-string-is-a-prefix-of-array/) |
 | 2053 | [Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/2053-kth-distinct-string-in-an-array/) |
 | 2652 | [Sum Multiples](https://leetcode.com/problems/sum-multiples) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/2652-sum-multiples/) |
 | 3360 | [Stone Removal Game](https://leetcode.com/problems/stone-removal-game) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/3360-stone-removal-game/) |
+| 3842 | [Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/3842-toggle-light-bulbs/) |
 | 3894 | [Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/3894-traffic-signal-color/) |
 
 </details>
 
 <details>
-<summary><b>Medium</b> (42)</summary>
+<summary><b>Medium</b> (43)</summary>
 
 | # | Problem | Solution |
 | --- | --- | --- |
@@ -91,6 +93,7 @@
 | 2104 | [Sum of Subarray Ranges](https://leetcode.com/problems/sum-of-subarray-ranges) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/2104-sum-of-subarray-ranges/) |
 | 2256 | [Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/2256-minimum-average-difference/) |
 | 3561 | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/3561-resulting-string-after-adjacent-removals/) |
+| 3738 | [Longest Non-Decreasing Subarray After Replacing at Most One Element](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) |
 | 3872 | [Longest Arithmetic Sequence After Changing At Most One Element](https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) |
 | 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/3946-maximum-number-of-items-from-sale-i/) |
 | 3947 | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/3947-maximum-number-of-items-from-sale-ii/) · [TypeScript](https://github.com/w4ter-fox/LeetCode/tree/main/TypeScript/Medium/3947-maximum-number-of-items-from-sale-ii/) |
