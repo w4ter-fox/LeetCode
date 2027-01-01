@@ -352,6 +352,7 @@
 | [0173-binary-search-tree-iterator](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0173-binary-search-tree-iterator/) | Medium |
 | [0222-count-complete-tree-nodes](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0222-count-complete-tree-nodes/) | Medium |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0230-kth-smallest-element-in-a-bst/) | Medium |
+| [0278-first-bad-version](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0278-first-bad-version/) | Easy |
 | [1201-ugly-number-iii](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/1201-ugly-number-iii/) | Medium |
 ## Binary Lifting
 | Problem Name | Difficulty |
@@ -553,6 +554,10 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2053-kth-distinct-string-in-an-array](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/2053-kth-distinct-string-in-an-array/) | Easy |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
 
 </details>
