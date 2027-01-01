@@ -2,8 +2,8 @@
 
 # LeetCode solutions
 
-<img src="https://img.shields.io/badge/solved-78-185FA5?style=flat-square" alt="solved">
-<img src="https://img.shields.io/badge/Python3-77-3B6D11?style=flat-square" alt="Python3">
+<img src="https://img.shields.io/badge/solved-79-185FA5?style=flat-square" alt="solved">
+<img src="https://img.shields.io/badge/Python3-78-3B6D11?style=flat-square" alt="Python3">
 <img src="https://img.shields.io/badge/TypeScript-12-3B6D11?style=flat-square" alt="TypeScript">
 
 </div>
@@ -11,7 +11,7 @@
 ## Progress
 
 <p align="center">
-<img src="https://img.shields.io/badge/Easy-25-3B6D11?style=for-the-badge" alt="Easy">
+<img src="https://img.shields.io/badge/Easy-26-3B6D11?style=for-the-badge" alt="Easy">
 <img src="https://img.shields.io/badge/Medium-43-BA7517?style=for-the-badge" alt="Medium">
 <img src="https://img.shields.io/badge/Hard-10-A32D2D?style=for-the-badge" alt="Hard">
 </p>
@@ -19,7 +19,7 @@
 ## Problems by difficulty
 
 <details>
-<summary><b>Easy</b> (25)</summary>
+<summary><b>Easy</b> (26)</summary>
 
 | # | Problem | Solution |
 | --- | --- | --- |
@@ -35,6 +35,7 @@
 | 0112 | [Path Sum](https://leetcode.com/problems/path-sum) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0112-path-sum/) |
 | 0190 | [Reverse Bits](https://leetcode.com/problems/reverse-bits) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0190-reverse-bits/) |
 | 0205 | [Isomorphic Strings](https://leetcode.com/problems/isomorphic-strings) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0205-isomorphic-strings/) |
+| 0278 | [First Bad Version](https://leetcode.com/problems/first-bad-version) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0278-first-bad-version/) |
 | 0543 | [Diameter of Binary Tree](https://leetcode.com/problems/diameter-of-binary-tree/) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0543-diameter-of-binary-tree/) |
 | 0637 | [Average of Levels in Binary Tree](https://leetcode.com/problems/average-of-levels-in-binary-tree) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0637-average-of-levels-in-binary-tree/) |
 | 0872 | [Leaf-Similar Trees](https://leetcode.com/problems/leaf-similar-trees) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0872-leaf-similar-trees/) |
