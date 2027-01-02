@@ -163,6 +163,7 @@
 | [2104-sum-of-subarray-ranges](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/2104-sum-of-subarray-ranges/) | Medium |
 | [2256-minimum-average-difference](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/2256-minimum-average-difference/) | Medium |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/3842-toggle-light-bulbs/) | Easy |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
@@ -330,6 +331,7 @@
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2262-total-appeal-of-a-string](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/2262-total-appeal-of-a-string/) | Hard |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/3946-maximum-number-of-items-from-sale-i/) | Medium |
 ## Greedy
@@ -399,6 +401,7 @@
 | [1791-find-center-of-star-graph](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/1791-find-center-of-star-graph/) | Easy |
 | [2076-process-restricted-friend-requests](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/2076-process-restricted-friend-requests/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/2097-valid-arrangement-of-pairs/) | Hard |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -491,6 +494,7 @@
 | [0190-reverse-bits](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0190-reverse-bits/) | Easy |
 | [0222-count-complete-tree-nodes](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0222-count-complete-tree-nodes/) | Medium |
 | [0672-bulb-switcher-ii](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0672-bulb-switcher-ii/) | Medium |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -521,6 +525,7 @@
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Medium/0210-course-schedule-ii/) | Medium |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 ## Directed Acyclic Graph
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -562,6 +567,10 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0278-first-bad-version](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/0278-first-bad-version/) | Easy |
+## Bitmask
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 <!---LeetCode Topics End-->
 
 </details>
