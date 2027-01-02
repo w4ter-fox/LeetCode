@@ -2,8 +2,8 @@
 
 # LeetCode solutions
 
-<img src="https://img.shields.io/badge/solved-80-185FA5?style=flat-square" alt="solved">
-<img src="https://img.shields.io/badge/Python3-79-3B6D11?style=flat-square" alt="Python3">
+<img src="https://img.shields.io/badge/solved-81-185FA5?style=flat-square" alt="solved">
+<img src="https://img.shields.io/badge/Python3-80-3B6D11?style=flat-square" alt="Python3">
 <img src="https://img.shields.io/badge/TypeScript-12-3B6D11?style=flat-square" alt="TypeScript">
 
 </div>
@@ -13,7 +13,7 @@
 <p align="center">
 <img src="https://img.shields.io/badge/Easy-27-3B6D11?style=for-the-badge" alt="Easy">
 <img src="https://img.shields.io/badge/Medium-43-BA7517?style=for-the-badge" alt="Medium">
-<img src="https://img.shields.io/badge/Hard-10-A32D2D?style=for-the-badge" alt="Hard">
+<img src="https://img.shields.io/badge/Hard-11-A32D2D?style=for-the-badge" alt="Hard">
 </p>
 
 ## Problems by difficulty
@@ -105,7 +105,7 @@
 </details>
 
 <details>
-<summary><b>Hard</b> (10)</summary>
+<summary><b>Hard</b> (11)</summary>
 
 | # | Problem | Solution |
 | --- | --- | --- |
@@ -119,6 +119,7 @@
 | 2097 | [Valid Arrangement of Pairs](https://leetcode.com/problems/valid-arrangement-of-pairs) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/2097-valid-arrangement-of-pairs/) |
 | 2262 | [Total Appeal of A String](https://leetcode.com/problems/total-appeal-of-a-string) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/2262-total-appeal-of-a-string/) |
 | 3500 | [Minimum Cost to Divide Array Into Subarrays](https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/3500-minimum-cost-to-divide-array-into-subarrays/) |
+| 3530 | [Maximum Profit from Valid Topological Order in DAG](https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Hard/3530-maximum-profit-from-valid-topological-order-in-dag/) |
 
 </details>
 
