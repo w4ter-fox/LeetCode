@@ -2,8 +2,8 @@
 
 # LeetCode solutions
 
-<img src="https://img.shields.io/badge/solved-79-185FA5?style=flat-square" alt="solved">
-<img src="https://img.shields.io/badge/Python3-78-3B6D11?style=flat-square" alt="Python3">
+<img src="https://img.shields.io/badge/solved-80-185FA5?style=flat-square" alt="solved">
+<img src="https://img.shields.io/badge/Python3-79-3B6D11?style=flat-square" alt="Python3">
 <img src="https://img.shields.io/badge/TypeScript-12-3B6D11?style=flat-square" alt="TypeScript">
 
 </div>
@@ -11,7 +11,7 @@
 ## Progress
 
 <p align="center">
-<img src="https://img.shields.io/badge/Easy-26-3B6D11?style=for-the-badge" alt="Easy">
+<img src="https://img.shields.io/badge/Easy-27-3B6D11?style=for-the-badge" alt="Easy">
 <img src="https://img.shields.io/badge/Medium-43-BA7517?style=for-the-badge" alt="Medium">
 <img src="https://img.shields.io/badge/Hard-10-A32D2D?style=for-the-badge" alt="Hard">
 </p>
@@ -19,7 +19,7 @@
 ## Problems by difficulty
 
 <details>
-<summary><b>Easy</b> (26)</summary>
+<summary><b>Easy</b> (27)</summary>
 
 | # | Problem | Solution |
 | --- | --- | --- |
@@ -42,6 +42,7 @@
 | 1071 | [Greatest Common Divisor of Strings](https://leetcode.com/problems/greatest-common-divisor-of-strings) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/1071-greatest-common-divisor-of-strings/) |
 | 1431 | [Kids With the Greatest Number of Candies](https://leetcode.com/problems/kids-with-the-greatest-number-of-candies) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/1431-kids-with-the-greatest-number-of-candies/) · [TypeScript](https://github.com/w4ter-fox/LeetCode/tree/main/TypeScript/Easy/1431-kids-with-the-greatest-number-of-candies/) |
 | 1791 | [Find Center of Star Graph](https://leetcode.com/problems/find-center-of-star-graph) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/1791-find-center-of-star-graph/) |
+| 1796 | [Second Largest Digit in a String](https://leetcode.com/problems/second-largest-digit-in-a-string) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/1796-second-largest-digit-in-a-string/) |
 | 1844 | [Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/1844-replace-all-digits-with-characters/) · [TypeScript](https://github.com/w4ter-fox/LeetCode/tree/main/TypeScript/Easy/1844-replace-all-digits-with-characters/) |
 | 1961 | [Check If String Is a Prefix of Array](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/1961-check-if-string-is-a-prefix-of-array/) |
 | 2053 | [Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array) | [Python3](https://github.com/w4ter-fox/LeetCode/tree/main/Python3/Easy/2053-kth-distinct-string-in-an-array/) |
